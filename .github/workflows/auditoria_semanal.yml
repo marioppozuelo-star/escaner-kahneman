@@ -1,0 +1,29 @@
+name: Auditoria Semanal Kahneman
+
+on:
+  schedule:
+    # 18:00 UTC los domingos = 19:00 CET en invierno (20:00 en verano)
+    - cron: '0 18 * * 0'
+  workflow_dispatch: # Te permite lanzar el informe a mano en cualquier momento
+
+jobs:
+  auditar-rendimiento:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar archivos del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar librerias ligeras
+        run: pip install --no-cache-dir pandas yfinance requests python-dotenv
+
+      - name: Ejecutar evaluar.py y enviar informe a Telegram
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python evaluar.py
