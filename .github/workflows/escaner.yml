@@ -1,0 +1,44 @@
+name: Escaner Kahneman Diario
+
+on:
+  schedule:
+    # 21:15 UTC = 22:15 hora de España/Países Bajos en invierno (23:15 en verano), lunes a viernes
+    - cron: '15 21 * * 1-5'
+  workflow_dispatch: # Permite ejecutarlo manualmente con un botón cuando quieras
+
+permissions:
+  contents: write
+
+jobs:
+  ejecutar-escaner:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar archivos del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias (PyTorch CPU ligero + librerías)
+        run: |
+          pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --no-cache-dir -r requirements.txt
+
+      - name: Ejecutar escaner.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python escaner.py
+
+      - name: Guardar historial actualizado en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for f in historico_diario.csv alertas.csv veredictos_ia.jsonl; do
+            [ -f "$f" ] && git add "$f"
+          done
+          git diff --staged --quiet || (git commit -m "Actualizacion diaria escaner" && git push)
