@@ -73,7 +73,7 @@ COOLDOWN_EVENTOS_DIAS = 10
 
 # Configuración del Juez IA (reutiliza la misma API key de Gemini)
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
-GEMINI_MODEL = "gemini-3.8-flash"
+GEMINI_MODEL = "gemini-4-hydrogen"
 UMBRAL_CONFIANZA_IA = 70
 MODO_PRUEBA_IA = False
 
