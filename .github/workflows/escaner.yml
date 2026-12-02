@@ -41,11 +41,17 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python escaner_impulso.py
 
+      - name: Vigilar salidas y objetivos de venta
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python vigilar_salidas.py
+
       - name: Guardar historiales de ambos bots en el repositorio
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          for f in historico_diario.csv alertas.csv veredictos_ia.jsonl historico_impulso.csv alertas_impulso.csv veredictos_impulso.jsonl; do
+          for f in historico_diario.csv alertas.csv veredictos_ia.jsonl historico_impulso.csv alertas_impulso.csv veredictos_impulso.jsonl salidas_notificadas.csv; do
             [ -f "$f" ] && git add "$f"
           done
           git diff --staged --quiet || (git commit -m "Actualizacion diaria bots Kahneman + Impulso" && git pull --rebase --autostash && git push)
