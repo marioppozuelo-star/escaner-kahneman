@@ -27,6 +27,7 @@ load_dotenv()
 
 # Acciones líquidas con mucha prensa y fuerte tendencia a continuar impulsos
 WATCHLIST = {
+    # Tus 14 originales (mantienen su histórico)
     "NVDA": "Nvidia",
     "AMD": "AMD",
     "META": "Meta Platforms",
@@ -41,6 +42,18 @@ WATCHLIST = {
     "NKE": "Nike",
     "SBUX": "Starbucks",
     "PYPL": "PayPal",
+    # 11 incorporaciones con fuertes movimientos por catalizadores
+    "TSLA": "Tesla",
+    "AVGO": "Broadcom",
+    "PANW": "Palo Alto Networks",
+    "COIN": "Coinbase",
+    "HOOD": "Robinhood",
+    "DASH": "DoorDash",
+    "TSM": "TSMC",
+    "NET": "Cloudflare",
+    "DDOG": "Datadog",
+    "ARM": "Arm Holdings",
+    "MRVL": "Marvell Technology",
 }
 
 # Reglas cuantitativas de impulso temprano
