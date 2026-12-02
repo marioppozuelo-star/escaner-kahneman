@@ -1,2 +1,2 @@
 fecha_dia,hora,ticker,precio,ret_3d_pct,ret_6m_pct,exceso_3d_pct,rsi_14,ratio_volumen,eventos_5y,rebotes_ok_5y,tasa_rebote_10d,retorno_medio_10d,alpha_medio_10d,noticias_brutas,noticias_unicas,sentimiento_medio,pct_negativas,z_sent,z_news,fundamental,cerca_earnings,kahneman_score,estado,ia_decision,ia_confianza,ia_catalizador,ia_motivo,titular_top
-2026-12-02,12:51,MSFT,475.46,-2.95,11.69,-6.07,34.4,1.16,10,7,70.0,1.39,-0.18,70,20,-0.321,45.0,,,OK,False,65.7,ALERTA,,,,,Microsoft Stock Is Now Down for 2026. Here's Where I Stand on It.
+2026-12-02,13:18,MSFT,475.46,-2.95,11.69,-6.07,34.4,1.16,10,7,70.0,1.39,-0.18,90,20,-0.461,55.0,,,OK,False,71.5,ALERTA,,,,,Microsoft Stock Is Now Down for 2026. Here's Where I Stand on It.
