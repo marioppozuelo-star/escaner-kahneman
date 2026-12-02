@@ -48,4 +48,4 @@ jobs:
           for f in historico_diario.csv alertas.csv veredictos_ia.jsonl historico_impulso.csv alertas_impulso.csv veredictos_impulso.jsonl; do
             [ -f "$f" ] && git add "$f"
           done
-          git diff --staged --quiet || (git commit -m "Actualizacion diaria bots Kahneman + Impulso" && git push)
+          git diff --staged --quiet || (git commit -m "Actualizacion diaria bots Kahneman + Impulso" && git pull --rebase --autostash && git push)
