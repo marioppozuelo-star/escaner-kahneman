@@ -75,7 +75,7 @@ UMBRAL_CONFIANZA_IA = 70           # Confianza mínima (0-100) para aprobar comp
 
 # Ponlo en True SOLO la primera vez si hoy no hay alertas y quieres probar
 # cómo responde Gemini en JSON con la acción más castigada de la lista.
-MODO_PRUEBA_IA = True
+MODO_PRUEBA_IA = False
 
 CSV_HISTORICO = "historico_diario.csv"
 CSV_ALERTAS = "alertas.csv"
