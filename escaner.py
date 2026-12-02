@@ -70,12 +70,12 @@ COOLDOWN_EVENTOS_DIAS = 15    # Separación mínima entre caídas pasadas para n
 
 # Configuración del Juez IA (Gemini API gratuita)
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
-GEMINI_MODEL = "gemini-3.8-flash"  # Modelo gratuito en AI Studio (alternativa: "gemini-3.5-flash-lite")
+GEMINI_MODEL = "gemini-4-hydrogen"  # Modelo gratuito en AI Studio (alternativa: "gemini-3.5-flash-lite")
 UMBRAL_CONFIANZA_IA = 70           # Confianza mínima (0-100) para aprobar compra automática
 
 # Ponlo en True SOLO la primera vez si hoy no hay alertas y quieres probar
 # cómo responde Gemini en JSON con la acción más castigada de la lista.
-MODO_PRUEBA_IA = False
+MODO_PRUEBA_IA = True
 
 CSV_HISTORICO = "historico_diario.csv"
 CSV_ALERTAS = "alertas.csv"
