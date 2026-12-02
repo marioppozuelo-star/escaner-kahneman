@@ -26,6 +26,7 @@ load_dotenv()
 # ============================================================
 
 WATCHLIST = {
+    # Tus 12 originales (mantienen su histórico)
     "PYPL": "PayPal",
     "NKE": "Nike",
     "SBUX": "Starbucks",
@@ -38,6 +39,20 @@ WATCHLIST = {
     "MCD": "McDonald's",
     "BA": "Boeing",
     "NVDA": "Nvidia",
+    # 13 incorporaciones líquidas con alta cobertura mediática
+    "AAPL": "Apple",
+    "MSFT": "Microsoft",
+    "GOOGL": "Google",
+    "AMZN": "Amazon",
+    "META": "Meta Platforms",
+    "TSLA": "Tesla",
+    "AMD": "AMD",
+    "CRM": "Salesforce",
+    "ADBE": "Adobe",
+    "COST": "Costco",
+    "TGT": "Target",
+    "JPM": "JPMorgan",
+    "V": "Visa",
 }
 
 # Reglas de alerta cuantitativa
