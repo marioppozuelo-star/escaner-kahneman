@@ -24,3 +24,28 @@ fecha_dia,hora,ticker,precio,ret_1d_pct,ret_2d_pct,exceso_2d_pct,rsi_14,sobre_sm
 2026-12-02,16:53,NFLX,60.38,-1.05,-1.95,-2.82,43.2,False,0.32,-44.8,15,10,66.7,2.43,2.82,3.24,84,20,-0.19,0.0,,,OK,False,10.0,Normal,,,,,Is Netflix Stock Ready For Single-Digit Growth?
 2026-12-02,16:53,UBER,66.11,0.22,0.4,-0.47,45.0,False,0.48,-28.6,22,9,40.9,1.28,0.91,0.84,24,20,-0.073,15.0,,,OK,False,10.0,Normal,,,,,"Uber-Backed Motional Goes Fully Driverless In Las Vegas, Weeks After Uber's San Francisco Bay Area Trials"
 2026-12-02,16:53,NKE,35.69,0.92,-0.49,-1.36,47.4,False,0.21,-45.3,11,7,63.6,0.44,0.29,-0.46,22,20,-0.01,30.0,,,OK,False,10.0,Normal,,,,,"Should You Avoid Nike Stock, Even at a 4.4% Yield?"
+2026-12-03,21:03,NET,373.66,13.24,12.38,12.35,67.4,True,2.17,0.0,27,12,44.4,0.35,-0.83,-1.23,100,20,0.018,35.0,,,OK,False,75.2,Normal,,,,,Where Could Cloudflare Stock’s Next Growth Come From?
+2026-12-03,21:03,PANW,461.91,14.17,16.18,16.15,74.0,True,2.1,0.0,17,9,52.9,0.73,1.43,0.72,100,20,0.095,30.0,,,OK,False,73.4,Normal,,,,,Why Is Palo Alto Networks Stock Surging Today?
+2026-12-03,21:03,CRWD,271.62,13.53,16.59,16.56,65.3,True,1.71,-2.6,19,9,47.4,0.08,0.41,0.04,100,20,0.144,40.0,,,OK,False,72.6,Normal,,,,,Why Is CrowdStrike Stock Surging Today?
+2026-12-03,21:03,AMD,490.43,7.14,5.76,5.73,50.7,True,0.59,-24.5,18,8,44.4,-0.8,-1.29,-0.86,100,20,-0.184,5.0,,,OK,False,38.7,Normal,,,,,AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues
+2026-12-03,21:03,PLTR,181.77,-1.13,0.68,0.65,56.9,True,0.57,-13.0,28,14,50.0,0.76,0.51,0.17,46,20,0.277,50.0,,,OK,False,36.6,Normal,,,,,Palantir Stock Advance Sets Up Profit Opportunity With A Bull Put Spread
+2026-12-03,21:03,MRVL,161.45,4.89,5.06,5.03,48.6,True,1.03,-49.0,24,12,50.0,-0.03,1.61,1.29,100,20,-0.266,10.0,,,OK,False,35.7,Normal,,,,,Prediction: Marvell Technology Stock Will Become a Multibagger by 2030
+2026-12-03,21:03,COIN,97.38,-9.92,-11.14,-11.17,30.1,False,2.81,-64.9,22,14,63.6,3.23,3.82,3.26,100,20,-0.584,5.0,,,DEBIL,False,35.0,Normal,,,,,Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves
+2026-12-03,21:03,DDOG,190.53,1.35,3.06,3.03,49.1,True,1.4,-35.0,24,13,54.2,0.04,0.63,0.23,27,20,-0.057,0.0,,,OK,False,31.8,Normal,,,,,Has Buying The Dips In Datadog Stock Paid Off?
+2026-12-03,21:03,DIS,129.93,-1.08,-0.81,-0.84,70.9,True,0.67,-1.1,14,9,64.3,-0.29,0.22,0.28,50,20,0.139,25.0,,,OK,False,30.6,Normal,,,,,Disney Finally Has Momentum. The Case to Buy the Stock Now.
+2026-12-03,21:03,SBUX,109.4,-0.55,-0.06,-0.09,59.6,True,0.65,-0.6,12,7,58.3,-0.14,0.53,-1.35,93,20,0.115,15.0,,,OK,False,29.6,Normal,,,,,Why Should Starbucks Stock Holders Watch One Number Closely?
+2026-12-03,21:03,DASH,174.53,-0.66,3.17,3.14,51.5,True,0.42,-26.3,19,13,68.4,-0.29,1.64,0.49,47,20,0.004,5.0,,,OK,False,25.9,Normal,,,,,DASH Stock Quote Price and Forecast
+2026-12-03,21:03,TSLA,424.76,0.04,0.07,0.04,62.7,True,0.64,-13.3,13,6,46.2,1.21,2.05,0.8,100,20,-0.147,5.0,,,OK,False,25.2,Normal,,,,,"Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC"
+2026-12-03,21:03,HOOD,73.2,-2.94,-0.85,-0.88,43.4,False,1.59,-46.6,25,13,52.0,1.33,0.62,0.43,53,20,-0.168,5.0,,,OK,False,19.8,Normal,,,,,Robinhood's Weekend Trading Plan Matters Less Than You Think
+2026-12-03,21:03,NKE,36.05,1.66,1.95,1.92,49.1,False,0.68,-44.8,11,7,63.6,0.44,0.29,-0.46,28,20,-0.047,10.0,,,OK,False,19.6,Normal,,,,,Worst CEOs Of 2026: Nike’s Elliott Hill
+2026-12-03,21:03,SPOT,630.39,-0.69,0.84,0.81,63.5,True,0.52,-0.7,20,8,40.0,-1.32,-1.48,-2.06,0,0,0.0,0.0,,,OK,False,19.1,Normal,,,,,
+2026-12-03,21:03,AVGO,344.08,1.09,0.65,0.62,54.4,True,0.45,-28.3,19,6,31.6,1.22,-1.1,-0.63,100,20,-0.012,15.0,,,OK,False,19.1,Normal,,,,,A Once-in-a-Decade Opportunity: Broadcom Is One of the Smartest Stocks You Can Buy Right Now
+2026-12-03,21:03,AMZN,258.78,-1.41,-1.41,-1.44,51.0,False,0.67,-8.9,16,9,56.2,0.78,0.4,-0.43,100,20,0.143,30.0,,,OK,False,15.7,Normal,,,,,"Why AWS, not Prime packages, could power Amazon stock in 2027"
+2026-12-03,21:03,ARM,179.63,3.34,0.08,0.05,46.1,True,1.27,-59.1,22,10,45.5,5.31,2.87,2.75,25,20,-0.185,15.0,,,OK,False,14.8,Normal,,,,,Hunterbrook Targets Arm Stock Over SoftBank 'Magic Money Glitch'
+2026-12-03,21:03,SHOP,140.92,-1.15,0.03,-0.0,46.9,False,0.76,-21.4,25,14,56.0,1.49,0.15,-0.12,18,18,0.043,16.7,,,OK,False,10.7,Normal,,,,,Booking vs. Shopify: Which Consumer Stock Is a Better Buy for 2027?
+2026-12-03,21:03,NVDA,150.57,-0.76,-3.74,-3.77,39.3,False,0.68,-37.0,12,7,58.3,1.38,2.74,2.72,100,20,-0.351,5.0,,,OK,False,10.0,Normal,,,,,Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028
+2026-12-03,21:03,META,627.51,-2.91,-3.16,-3.19,49.2,True,0.58,-19.3,12,9,75.0,1.08,1.94,1.78,43,20,-0.217,10.0,,,OK,False,10.0,Normal,,,,,Meta Stock Moves Lower: What's Going On?
+2026-12-03,21:03,NFLX,59.78,-0.7,-2.03,-2.06,41.4,False,0.83,-44.5,15,10,66.7,2.43,2.82,3.24,100,20,-0.214,0.0,,,OK,False,10.0,Normal,,,,,Netflix: This Stock Rarely Trades at Such an Attractive Price
+2026-12-03,21:03,UBER,65.35,-1.19,-0.93,-0.96,42.4,False,0.87,-29.4,23,9,39.1,0.62,0.48,0.52,58,20,-0.181,0.0,,,OK,False,10.0,Normal,,,,,Target and Uber Both Have Bull Cases. Here's Which Stock I Prefer.
+2026-12-03,21:03,PYPL,58.03,-1.63,-2.7,-2.73,51.3,False,0.87,-6.6,14,7,50.0,0.15,-0.19,-0.73,90,20,-0.005,5.0,,,OK,False,10.0,Normal,,,,,PayPal Stock Is Down 81% From Its Record. Time to Buy the Dip?
+2026-12-03,21:03,TSM,375.74,1.38,-0.68,-0.71,48.6,True,0.44,-22.7,17,8,47.1,0.86,1.11,0.95,100,20,-0.065,15.0,,,OK,False,10.0,Normal,,,,,Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?
