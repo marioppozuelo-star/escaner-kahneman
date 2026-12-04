@@ -61,3 +61,28 @@ fecha_dia,hora,ticker,precio,ret_3d_pct,ret_6m_pct,exceso_3d_pct,rsi_14,ratio_vo
 2026-12-03,21:01,TGT,175.92,2.88,45.65,2.02,66.1,0.49,16,9,56.2,2.27,-0.01,100,20,0.357,25.0,,,OK,False,20.0,Normal,,,,,Can Target Stock Fall 30%?
 2026-12-03,21:01,UNH,363.01,2.22,-8.05,1.35,45.2,0.64,21,11,52.4,-0.82,-1.23,0,0,0.0,0.0,,,OK,False,0.0,Normal,,,,,
 2026-12-03,21:01,MCD,281.09,1.66,1.87,0.8,63.2,0.63,16,7,43.8,0.15,-0.18,0,0,0.0,0.0,,,OK,False,0.0,Normal,,,,,
+2026-12-04,10:41,CRM,182.88,-5.52,-1.07,-6.37,30.9,3.26,21,8,38.1,-1.49,-1.56,100,20,-0.583,65.0,,,OK,False,88.8,ALERTA,,,,,META_TITLE_QUOTE
+2026-12-04,10:41,MSFT,467.11,-4.12,12.53,-4.98,31.9,0.69,9,7,77.8,2.06,-0.19,100,20,-0.4,55.0,,,OK,False,65.2,ALERTA,,,,,Microsoft (MSFT) Stock Sinks As Market Gains: What You Should Know
+2026-12-04,10:41,ADBE,217.81,-3.81,-13.37,-4.66,35.7,1.04,27,16,59.3,1.43,-0.08,100,20,-0.0,10.0,,,OK,False,44.9,Normal,,,,,How Far Could Adobe Stock Move By December 2027?
+2026-12-04,10:41,NVDA,150.57,-1.14,-26.39,-1.99,39.3,0.71,19,13,68.4,3.44,3.1,100,20,-0.224,35.0,,,OK,False,41.1,Normal,,,,,Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits
+2026-12-04,10:41,NFLX,59.78,-2.92,-27.26,-3.78,41.4,0.86,26,14,53.8,1.16,1.32,100,20,-0.079,10.0,,,OK,False,40.2,Normal,,,,,Can Netflix Stock Bounce Here As Growth Slows?
+2026-12-04,10:41,META,627.51,-0.94,6.0,-1.79,49.2,0.63,19,10,52.6,-0.65,-0.67,65,20,-0.234,35.0,,,OK,False,36.5,Normal,,,,,Meta Platforms (META) Stock Sinks As Market Gains: Here's Why
+2026-12-04,10:41,PYPL,58.03,-1.91,40.89,-2.76,51.3,0.88,25,8,32.0,-2.49,-2.07,100,20,-0.048,10.0,,,OK,False,32.4,Normal,,,,,PayPal Stock Is Down 81% From Its Record. Time to Buy the Dip?
+2026-12-04,10:41,JPM,320.91,-0.43,3.71,-1.29,42.2,0.85,7,2,28.6,-1.88,-1.43,100,20,-0.13,25.0,,,DEBIL,False,32.4,Normal,,,,,JPMorgan Chase & Co. (JPM) Stock Dips While Market Gains: Key Facts
+2026-12-04,10:41,UBER,65.34,-0.76,-7.59,-1.61,42.4,0.98,20,14,70.0,3.86,3.39,74,20,-0.094,10.0,,,OK,False,31.9,Normal,,,,,Target and Uber Both Have Bull Cases. Here's Which Stock I Prefer.
+2026-12-04,10:41,AAPL,346.85,-2.02,13.04,-2.87,47.9,0.71,12,8,66.7,2.97,0.94,90,20,0.017,10.0,,,OK,False,30.8,Normal,,,,,Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push
+2026-12-04,10:41,LULU,103.14,2.06,-9.71,1.2,46.9,0.78,31,15,48.4,-1.27,-1.84,91,20,-0.248,30.0,,,OK,False,30.3,Normal,,,,,Is Lululemon Stock a Buy for 2027?
+2026-12-04,10:41,GOOGL,291.71,-1.17,-20.75,-2.02,49.0,0.7,15,10,66.7,1.93,1.35,74,20,0.056,20.0,,,DEBIL,False,27.6,Normal,,,,,Alphabet (GOOGL) Stock Looks Reasonable Given Its Cash Flow Outlook
+2026-12-04,10:41,NKE,36.07,0.59,-14.22,-0.27,49.2,0.88,27,10,37.0,-0.7,-1.2,25,20,-0.137,35.0,,,OK,False,26.7,Normal,,,,,Worst CEOs Of 2026: Nike’s Elliott Hill
+2026-12-04,10:41,AMZN,258.78,0.02,5.18,-0.84,51.0,0.69,17,10,58.8,3.63,1.72,100,20,-0.086,25.0,,,DEBIL,False,26.7,Normal,,,,,META_TITLE_QUOTE
+2026-12-04,10:41,TSLA,424.76,2.67,8.63,1.81,62.7,0.7,26,13,50.0,1.01,-0.29,100,20,-0.135,20.0,,,OK,False,25.6,Normal,,,,,Should You Buy Tesla Stock Before a Possible SpaceX Merger?
+2026-12-04,10:41,AMD,490.43,14.65,5.16,13.79,50.7,0.61,23,12,52.2,1.3,0.55,100,20,-0.098,25.0,,,OK,False,24.1,Normal,,,,,AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues
+2026-12-04,10:41,SBUX,109.4,0.13,16.15,-0.73,59.6,0.66,19,10,52.6,1.05,-0.15,100,20,0.14,5.0,,,OK,False,22.7,Normal,,,,,Is Starbucks Stock Outperforming the Nasdaq?
+2026-12-04,10:41,V,430.33,0.37,33.49,-0.49,60.2,0.75,5,2,40.0,1.31,0.07,27,20,0.212,0.0,,,OK,False,21.8,Normal,,,,,Mastercard Stock And Payment Rivals Facing The Next Security Reset
+2026-12-04,10:41,DIS,129.95,1.06,31.33,0.2,71.0,1.02,20,13,65.0,1.5,0.8,78,20,0.245,5.0,,,OK,False,20.2,Normal,,,,,Disney (DIS) Stock Looks Fully Priced On Its 48% Run
+2026-12-04,10:41,MCD,281.0,1.63,1.83,0.78,63.2,0.92,16,7,43.8,0.15,-0.18,34,20,0.071,10.0,,,OK,False,20.0,Normal,,,,,"MCD: McDonald's Corp Latest Stock Price, Analysis, News and Trading Ideas"
+2026-12-04,10:41,BA,173.57,1.49,-19.44,0.64,52.4,0.82,25,13,52.0,1.89,1.47,49,20,0.088,5.0,,,OK,False,20.0,Normal,,,,,BA Stock Quote Price and Forecast
+2026-12-04,10:41,COST,1095.26,1.44,16.22,0.58,67.3,0.74,8,6,75.0,1.98,2.1,46,20,0.317,10.0,,,OK,False,20.0,Normal,,,,,"Costco making $13.3 billion payout this week, but not everyone gets money"
+2026-12-04,10:41,TGT,175.95,2.9,45.67,2.05,66.2,0.6,16,9,56.2,2.27,-0.01,100,20,0.413,20.0,,,OK,False,20.0,Normal,,,,,Target Stock Leads A Tariff Refund Story Retail Investors May Want To Track
+2026-12-04,10:41,UNH,362.97,2.21,-8.06,1.35,45.2,0.85,21,11,52.4,-0.82,-1.23,21,20,0.083,15.0,,,OK,False,16.8,Normal,,,,,Here’s How Much You Would Have Made Owning UnitedHealth Group Stock In The Last 20 Years
+2026-12-04,10:41,CRWD,271.62,15.47,61.91,14.61,65.3,1.87,17,10,58.8,2.01,1.79,0,0,0.0,0.0,,,OK,False,8.7,Normal,,,,,
