@@ -74,3 +74,28 @@ fecha_dia,hora,ticker,precio,ret_1d_pct,ret_2d_pct,exceso_2d_pct,rsi_14,sobre_sm
 2026-12-04,10:44,NFLX,59.78,-0.7,-2.03,-2.05,41.4,False,0.86,-44.5,15,10,66.7,2.43,2.82,3.24,42,20,-0.219,5.0,,,OK,False,10.0,Normal,,,,,Can Netflix Stock Bounce Here As Growth Slows?
 2026-12-04,10:44,UBER,65.34,-1.19,-0.94,-0.96,42.4,False,0.98,-29.4,23,9,39.1,0.62,0.48,0.52,53,20,-0.094,0.0,,,OK,False,10.0,Normal,,,,,Target and Uber Both Have Bull Cases. Here's Which Stock I Prefer.
 2026-12-04,10:44,TSM,376.05,1.47,-0.6,-0.62,48.7,True,0.51,-22.6,17,8,47.1,0.86,1.11,0.95,100,20,-0.064,15.0,,,OK,False,10.0,Normal,,,,,Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?
+2026-12-05,02:57,NET,384.01,2.77,16.37,17.83,69.2,True,1.34,0.0,27,12,44.4,0.35,-0.83,-1.23,100,20,0.032,20.0,,,OK,False,61.9,Normal,,,,,Cloudflare Stocks Jump 11.54% After Joining Big Tech's Post-Quantum Call
+2026-12-05,02:57,CRWD,267.31,-1.59,11.73,13.19,63.1,True,0.9,-4.1,19,9,47.4,0.08,0.41,0.04,100,20,0.109,25.0,,,OK,False,59.4,Normal,,,,,Why Is CrowdStrike Stock Surging Today?
+2026-12-05,02:57,PANW,466.61,1.02,15.33,16.79,74.6,True,1.03,0.0,17,9,52.9,0.73,1.43,0.72,100,20,0.145,30.0,,,OK,False,56.4,Normal,,,,,"Palo Alto Networks, Inc. (PANW) Stock Price, News, Quote & History"
+2026-12-05,02:57,DIS,130.03,0.06,-1.0,0.45,71.1,True,0.81,-1.0,14,9,64.3,-0.29,0.22,0.28,41,20,0.15,20.0,,,OK,False,33.2,Normal,,,,,d'Amico International Shipping (BIT:DIS) Stock Gets Fair Value Boost On Margin Outlook
+2026-12-05,02:57,SBUX,109.37,-0.03,-0.58,0.88,59.5,True,0.78,-0.6,12,7,58.3,-0.14,0.53,-1.35,100,20,0.046,10.0,,,OK,False,31.2,Normal,,,,,"Starbucks Stock Yields 2.3%. Here's How Much $10,000 Invested Pays in 2027, Even Without Another Raise."
+2026-12-05,02:57,SPOT,630.52,0.1,-0.67,0.78,63.4,True,0.7,-0.7,20,8,40.0,-1.32,-1.48,-2.06,100,20,0.04,10.0,,,OK,False,30.5,Normal,,,,,1 Reason to Buy Spotify Stock
+2026-12-05,02:57,TSLA,410.65,-3.32,-3.28,-1.82,56.6,True,0.91,-16.2,13,6,46.2,1.21,2.05,0.8,100,20,-0.2,10.0,,,OK,False,21.5,Normal,,,,,Tesla’s Annual Meeting Proved It Needs a SpaceX Bailout
+2026-12-05,02:57,COIN,91.32,-6.22,-15.52,-14.06,27.7,False,1.64,-67.1,22,14,63.6,3.23,3.82,3.26,100,20,-0.373,5.0,,,DEBIL,False,20.7,Normal,,,,,Bitcoin sell-off tests Trump Media’s new $200 million loan
+2026-12-05,02:57,DDOG,186.54,-2.09,-0.78,0.68,47.0,True,1.21,-36.4,24,13,54.2,0.04,0.63,0.23,76,20,0.06,10.0,,,OK,False,19.3,Normal,,,,,Datadog (DDOG) Up 9.1% Since Last Earnings Report: Can It Continue?
+2026-12-05,02:57,ARM,161.39,-10.15,-7.15,-5.69,40.1,False,1.36,-63.3,22,10,45.5,5.31,2.87,2.75,38,20,-0.509,10.0,,,OK,False,16.0,Normal,,,,,Why Arm Holdings Stock Was Falling Today
+2026-12-05,02:57,PLTR,177.92,-2.12,-3.22,-1.76,53.9,True,0.65,-14.9,28,14,50.0,0.76,0.51,0.17,100,20,-0.145,10.0,,,OK,False,14.7,Normal,,,,,Management Raised The Bar For Palantir Stock; Does The Chart Agree?
+2026-12-05,02:57,SHOP,141.67,0.53,-0.62,0.83,47.6,True,0.79,-21.0,25,14,56.0,1.49,0.15,-0.12,41,20,-0.142,5.0,,,OK,False,14.2,Normal,,,,,"Cathie Wood’s ARK sells Amazon and Shopify stock, buys Beam Therapeutics"
+2026-12-05,02:57,NFLX,57.98,-3.01,-3.69,-2.23,36.4,False,1.06,-46.2,15,10,66.7,2.43,2.82,3.24,89,20,-0.142,5.0,,,OK,False,11.0,Normal,,,,,NFLX Stock Quote Price and Forecast
+2026-12-05,02:57,MRVL,151.91,-5.91,-1.31,0.15,44.9,True,0.87,-52.0,24,12,50.0,-0.03,1.61,1.29,40,20,-0.141,10.0,,,OK,False,10.8,Normal,,,,,Marvell Technology(MRVL) Stock Price Today | Quotes & News
+2026-12-05,02:57,AMD,451.14,-8.01,-1.44,0.01,45.6,False,0.77,-30.5,18,8,44.4,-0.8,-1.29,-0.86,100,20,-0.659,0.0,,,OK,False,10.1,Normal,,,,,Prediction: AMD Stock Will Trade at This Price by the End of 2027
+2026-12-05,02:57,NVDA,138.81,-7.81,-8.51,-7.05,34.6,False,0.9,-41.9,12,7,58.3,1.38,2.74,2.72,100,20,-0.448,10.0,,,OK,False,10.0,Normal,,,,,"NVIDIA Corporation (NVDA) stock price, news, quote and history"
+2026-12-05,02:57,META,625.7,-0.29,-3.19,-1.73,48.8,True,0.87,-19.5,12,9,75.0,1.08,1.94,1.78,66,20,-0.001,25.0,,,OK,False,10.0,Normal,,,,,How To Protect Meta Stock Gains In Your Savings
+2026-12-05,02:57,AMZN,254.52,-1.65,-3.03,-1.57,48.0,False,0.79,-10.4,16,9,56.2,0.78,0.4,-0.43,100,20,-0.249,5.0,,,OK,False,10.0,Normal,,,,,META_TITLE_QUOTE
+2026-12-05,02:57,UBER,64.56,-1.19,-2.37,-0.92,39.8,False,0.91,-30.3,23,9,39.1,0.62,0.48,0.52,52,20,-0.049,10.0,,,OK,False,10.0,Normal,,,,,Uber Technologies Inc. stock outperforms competitors despite losses on the day
+2026-12-05,02:57,NKE,34.74,-3.69,-2.03,-0.57,43.8,False,0.71,-46.8,11,7,63.6,0.44,0.29,-0.46,55,20,-0.264,0.0,,,OK,False,10.0,Normal,,,,,Is Nike Stock a Bargain or a Trap Heading Into 2027?
+2026-12-05,02:57,PYPL,57.51,-0.66,-2.27,-0.81,49.8,False,0.8,-7.2,14,7,50.0,0.15,-0.19,-0.73,87,20,-0.044,5.0,,,OK,False,10.0,Normal,,,,,PayPal vs. Visa: Which Stock Is a Better Buy for 2027?
+2026-12-05,02:57,AVGO,317.18,-7.82,-6.81,-5.35,45.9,False,0.87,-33.9,19,6,31.6,1.22,-1.1,-0.63,100,20,-0.303,5.0,,,OK,True,10.0,Normal,,,,,Why Is Broadcom Stock Falling on Friday?
+2026-12-05,02:57,HOOD,69.06,-5.66,-8.43,-6.97,38.9,False,0.95,-49.6,25,13,52.0,1.33,0.62,0.43,100,20,-0.049,5.0,,,OK,False,10.0,Normal,,,,,Coinbase Global vs. Robinhood Markets: Which Stock Is a Better Buy for 2027?
+2026-12-05,02:57,DASH,171.39,-1.8,-2.45,-0.99,48.6,True,0.47,-27.7,19,13,68.4,-0.29,1.64,0.49,43,20,-0.191,5.0,,,OK,False,10.0,Normal,,,,,DASH Stock Quote Price and Forecast
+2026-12-05,02:57,TSM,358.41,-4.69,-3.29,-1.83,44.2,False,0.74,-26.2,17,8,47.1,0.86,1.11,0.95,100,20,-0.044,20.0,,,OK,False,10.0,Normal,,,,,3 Semiconductor Stocks Riding TSMC Arizona Spending Including Lam Research Stock
