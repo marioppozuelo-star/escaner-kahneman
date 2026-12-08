@@ -99,3 +99,28 @@ fecha_dia,hora,ticker,precio,ret_1d_pct,ret_2d_pct,exceso_2d_pct,rsi_14,sobre_sm
 2026-12-05,02:57,HOOD,69.06,-5.66,-8.43,-6.97,38.9,False,0.95,-49.6,25,13,52.0,1.33,0.62,0.43,100,20,-0.049,5.0,,,OK,False,10.0,Normal,,,,,Coinbase Global vs. Robinhood Markets: Which Stock Is a Better Buy for 2027?
 2026-12-05,02:57,DASH,171.39,-1.8,-2.45,-0.99,48.6,True,0.47,-27.7,19,13,68.4,-0.29,1.64,0.49,43,20,-0.191,5.0,,,OK,False,10.0,Normal,,,,,DASH Stock Quote Price and Forecast
 2026-12-05,02:57,TSM,358.41,-4.69,-3.29,-1.83,44.2,False,0.74,-26.2,17,8,47.1,0.86,1.11,0.95,100,20,-0.044,20.0,,,OK,False,10.0,Normal,,,,,3 Semiconductor Stocks Riding TSMC Arizona Spending Including Lam Research Stock
+2026-12-08,07:10,SHOP,147.02,3.78,4.33,6.77,52.4,True,2.11,-18.0,25,14,56.0,1.49,0.15,-0.12,29,20,0.371,45.0,,,OK,False,74.3,Normal,,,,,"Shopify Inc. (SHOP) Stock Price, News, Quote & History"
+2026-12-08,07:10,META,650.6,3.98,3.68,6.12,55.1,True,1.06,-16.3,12,9,75.0,1.08,1.94,1.78,63,20,0.168,30.0,,,OK,False,55.5,Normal,,,,,"Meta Stock May Have Lost Its Muse Pop, but the AI Agent Hasn’t Lost Momentum"
+2026-12-08,07:10,DASH,180.59,5.37,3.47,5.91,56.3,True,1.0,-23.8,19,13,68.4,-0.29,1.64,0.49,51,20,0.0,10.0,,,OK,False,50.3,Normal,,,,,DoorDash’s Instacart Deal Faces Antitrust Hurdles. That Might Not Be Bad for the Stock.
+2026-12-08,07:10,DIS,132.94,2.24,2.3,4.74,74.7,True,0.88,0.0,14,9,64.3,-0.29,0.22,0.28,40,20,0.084,10.0,,,OK,False,47.0,Normal,,,,,"George Lucas Sold Star Wars to Disney and Took Almost Half the Price in Stock. Disney Just Raised Its Dividend 33%, and Those Shares Now Pay About $74 Million a Year"
+2026-12-08,07:10,SPOT,639.6,1.44,1.54,3.98,66.1,True,0.76,0.0,20,8,40.0,-1.32,-1.48,-2.06,42,20,0.04,5.0,,,OK,False,46.5,Normal,,,,,Spotify (SPOT) Stock Looks Fully Priced On Its 223% Run
+2026-12-08,07:10,SBUX,109.24,-0.12,-0.15,2.29,59.0,True,0.98,-0.7,12,7,58.3,-0.14,0.53,-1.35,51,20,0.065,10.0,,,OK,False,39.0,Normal,,,,,"SBUX Dec 2026 119.000 call (SBUX261211C00119000) stock price, news, quote and history"
+2026-12-08,07:10,COIN,98.55,7.92,1.2,3.64,34.6,False,1.58,-64.5,22,14,63.6,3.23,3.82,3.26,100,20,-0.133,15.0,,,DEBIL,False,37.9,Normal,,,,,How Low Could Coinbase Stock Go In A Sell-Off?
+2026-12-08,07:10,TSLA,368.12,-10.36,-13.33,-10.89,43.1,False,2.29,-24.9,13,6,46.2,1.21,2.05,0.8,100,20,-0.586,5.0,,,OK,False,31.5,Normal,,,,,Tesla's record $168 billion wipeout erases its entire SpaceX merger run
+2026-12-08,07:10,PANW,455.14,-2.46,-1.47,0.97,70.3,True,1.06,-2.5,17,9,52.9,0.73,1.43,0.72,85,20,-0.112,15.0,,,OK,False,30.9,Normal,,,,,PANW Stock Quote Price and Forecast
+2026-12-08,07:10,PYPL,57.84,0.57,-0.09,2.35,51.1,False,0.81,-6.7,14,7,50.0,0.15,-0.19,-0.73,34,20,0.014,5.0,,,OK,False,22.3,Normal,,,,,What Could Stop PayPal Stock Over The Next Six Months?
+2026-12-08,07:10,AMZN,255.26,0.29,-1.36,1.08,48.6,False,0.67,-10.1,15,9,60.0,0.68,0.61,-0.39,94,20,0.165,35.0,,,OK,False,22.0,Normal,,,,,Prediction: This Will Be Amazon's Stock Price at the End of 2027
+2026-12-08,07:10,NFLX,58.98,1.72,-1.34,1.1,40.7,False,0.98,-45.3,15,10,66.7,2.43,2.82,3.24,54,20,0.076,15.0,,,OK,False,18.5,Normal,,,,,Ad Growth Plans Could Be A Game Changer For Netflix Stock (NFLX)
+2026-12-08,07:10,PLTR,177.56,-0.2,-2.32,0.12,53.6,True,0.68,-15.1,28,14,50.0,0.76,0.51,0.17,80,20,0.079,10.0,,,OK,False,17.8,Normal,,,,,"Palantir Technologies Inc. (PLTR) Stock Price, News, Quote & History"
+2026-12-08,07:10,UBER,63.86,-1.08,-2.27,0.18,37.6,False,1.23,-31.0,22,9,40.9,1.28,0.91,0.84,44,20,0.017,10.0,,,OK,False,15.4,Normal,,,,,"Uber Technologies, Inc. (UBER) Stock Price and Data"
+2026-12-08,07:10,NET,362.3,-5.65,-3.04,-0.6,61.7,True,0.95,-5.7,26,12,46.2,0.39,-0.46,-0.98,0,0,0.0,0.0,,,OK,False,15.0,Normal,,,,,
+2026-12-08,07:10,CRWD,245.47,-8.17,-9.63,-7.19,53.1,True,1.08,-12.0,19,9,47.4,0.08,0.41,0.04,100,20,-0.105,15.0,,,OK,False,14.1,Normal,,,,,Why Is CrowdStrike Stock Falling on Monday?
+2026-12-08,07:10,DDOG,174.64,-6.38,-8.34,-5.9,41.5,False,1.1,-40.4,24,13,54.2,0.04,0.63,0.23,25,20,0.0,0.0,,,OK,False,11.7,Normal,,,,,DDOG Dec 2026 197.500 call (DDOG261211C00197500) Interactive Stock Chart - Yahoo Finance
+2026-12-08,07:10,NVDA,130.87,-5.72,-13.08,-10.64,31.9,False,0.86,-45.2,12,7,58.3,1.38,2.74,2.72,100,20,-0.436,0.0,,,OK,False,10.0,Normal,,,,,Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.
+2026-12-08,07:10,AMD,428.69,-4.98,-12.59,-10.15,42.9,False,0.51,-34.0,18,8,44.4,-0.8,-1.29,-0.86,100,20,-0.297,5.0,,,OK,False,10.0,Normal,,,,,"AMD is under scrutiny over China, but analysts say it’s not another Nvidia"
+2026-12-08,07:10,NKE,34.19,-1.58,-5.21,-2.77,41.8,False,0.84,-47.6,11,7,63.6,0.44,0.29,-0.46,41,20,-0.156,5.0,,,OK,False,10.0,Normal,,,,,Nike Stock Is Down 80% From Its Record. Is It Time to Buy the Dip?
+2026-12-08,07:10,AVGO,310.22,-2.19,-9.84,-7.4,44.0,False,0.72,-35.4,19,6,31.6,1.22,-1.1,-0.63,100,20,-0.152,5.0,,,OK,True,10.0,Normal,,,,,What to Watch for in Broadcom Earnings as AI Jitters Pressure Shares
+2026-12-08,07:10,MRVL,146.71,-3.42,-9.13,-6.69,43.0,False,0.77,-53.6,24,12,50.0,-0.03,1.61,1.29,36,20,-0.119,5.0,,,OK,False,10.0,Normal,,,,,"2 AI Stocks to Buy After Earnings: MRVL, NTAP"
+2026-12-08,07:10,TSM,340.8,-4.91,-9.37,-6.93,40.2,False,1.17,-29.8,17,8,47.1,0.44,0.67,0.54,0,0,0.0,0.0,,,OK,False,2.8,Normal,,,,,
+2026-12-08,07:10,HOOD,69.09,0.04,-5.61,-3.17,39.0,False,0.98,-49.4,25,13,52.0,1.33,0.62,0.43,0,0,0.0,0.0,,,OK,False,0.0,Normal,,,,,
+2026-12-08,07:10,ARM,153.85,-4.67,-14.35,-11.91,38.0,False,0.82,-65.0,22,10,45.5,5.31,2.87,2.75,0,0,0.0,0.0,,,OK,False,0.0,Normal,,,,,

@@ -111,3 +111,28 @@ fecha_dia,hora,ticker,precio,ret_3d_pct,ret_6m_pct,exceso_3d_pct,rsi_14,ratio_vo
 2026-12-05,02:56,MCD,284.64,4.72,3.92,6.2,66.1,0.72,16,7,43.8,0.15,-0.18,81,20,0.084,10.0,,,OK,False,20.0,Normal,,,,,McDonald's stock could be on the verge of a major turnaround
 2026-12-05,02:56,COST,1105.04,2.6,16.91,4.08,69.5,0.89,8,6,75.0,1.98,2.1,100,20,0.273,0.0,,,OK,False,20.0,Normal,,,,,"COST Stock In Focus Ahead Of Earnings Next Week: RBC Expects Strong Comparable-Sales Growth, But Flags Costco’s Valuation"
 2026-12-05,02:56,V,430.97,1.41,35.32,2.9,60.6,0.68,5,2,40.0,1.31,0.07,100,20,0.046,0.0,,,OK,False,20.0,Normal,,,,,"Decisive Dividend Corporation (DE.V) Stock Price, News, Quote & History"
+2026-12-08,07:09,TSLA,368.12,-13.3,-7.2,-10.9,43.1,2.29,28,13,46.4,1.12,0.13,100,20,-0.586,70.0,,,OK,False,85.8,ALERTA,,,,,Tesla's record $168 billion wipeout erases its entire SpaceX merger run
+2026-12-08,07:09,NVDA,130.87,-13.74,-36.97,-11.34,31.9,0.86,21,14,66.7,2.43,2.37,100,20,-0.47,55.0,,,OK,False,79.4,ALERTA,,,,,Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.
+2026-12-08,07:09,LULU,96.89,-6.76,-20.16,-4.36,38.4,1.55,32,15,46.9,-1.94,-2.35,51,20,-0.28,35.0,,,OK,True,58.5,Normal,,,,,Michael Burry Questions Lululemon’s Long-Term Prospects As LULU Heads Into Earnings: ‘Business Is In A Down Cycle’
+2026-12-08,07:09,CRM,180.21,-6.32,3.22,-3.92,29.6,0.78,22,8,36.4,-1.89,-1.73,94,20,-0.191,25.0,,,OK,False,54.2,Normal,,,,,"Salesforce, Inc. (CRM) Is a Trending Stock: Facts to Know Before Betting on It"
+2026-12-08,07:09,AMD,428.69,-6.35,-9.85,-3.95,42.9,0.51,25,13,52.0,0.88,0.35,100,20,-0.297,35.0,,,OK,False,48.8,Normal,,,,,"AMD is under scrutiny over China, but analysts say it’s not another Nvidia"
+2026-12-08,07:09,MSFT,458.57,-3.77,14.11,-1.37,32.6,0.8,10,7,70.0,1.29,-0.1,100,20,-0.183,30.0,,,OK,False,42.1,Normal,,,,,Microsoft stock is getting crushed. OpenAI's slowdown may be to blame
+2026-12-08,07:09,BA,164.99,-4.57,-23.09,-2.18,41.2,0.91,25,12,48.0,1.33,0.85,45,20,-0.216,35.0,,,OK,False,40.0,Normal,,,,,"Boeing Stock Slides As Analyst Cuts 737 Production, Free Cash Flow Forecasts"
+2026-12-08,07:09,NKE,34.19,-3.58,-21.73,-1.18,41.8,0.84,28,11,39.3,-0.59,-1.13,34,20,-0.207,25.0,,,OK,False,35.5,Normal,,,,,Nike Stock Is Down 80% From Its Record. Is It Time to Buy the Dip?
+2026-12-08,07:09,ADBE,214.91,-3.55,-9.66,-1.15,34.2,1.14,29,16,55.2,0.47,-0.58,100,20,0.233,15.0,,,OK,True,33.8,Normal,,,,,Adobe (ADBE) Heads Into Earnings On A Fair Value Debate
+2026-12-08,07:09,JPM,314.78,-3.17,1.62,-0.78,37.4,0.8,7,1,14.3,-1.99,-1.25,100,20,-0.1,20.0,,,DEBIL,False,32.8,Normal,,,,,JPM Stock Quote Price and Forecast
+2026-12-08,07:09,UBER,63.86,-3.43,-9.26,-1.03,37.6,1.23,21,15,71.4,3.52,3.41,53,20,0.017,5.0,,,OK,False,31.7,Normal,,,,,"Uber Technologies, Inc. (UBER) Stock Price and Data"
+2026-12-08,07:09,TGT,178.7,1.38,43.23,3.78,68.9,0.79,17,9,52.9,1.82,0.17,100,20,-0.233,55.0,,,OK,False,29.7,Normal,,,,,Target Corporation (TGT) Stock Forecasts
+2026-12-08,07:09,CRWD,245.47,2.6,52.25,5.0,53.1,1.08,19,11,57.9,1.69,1.94,100,20,-0.105,30.0,,,OK,False,25.2,Normal,,,,,Why Is CrowdStrike Stock Falling on Monday?
+2026-12-08,07:09,NFLX,58.98,-2.03,-27.55,0.37,40.7,0.98,26,14,53.8,1.07,1.25,86,20,0.076,5.0,,,OK,False,23.2,Normal,,,,,Ad Growth Plans Could Be A Game Changer For Netflix Stock (NFLX)
+2026-12-08,07:09,GOOGL,287.75,-1.25,-20.89,1.14,47.2,0.69,15,10,66.7,1.93,1.35,43,20,-0.068,30.0,,,DEBIL,False,22.8,Normal,,,,,"Alphabet (GOOGL) Stock Quotes, Company News And Chart Analysis"
+2026-12-08,07:09,PYPL,57.84,-1.71,40.19,0.69,51.1,0.81,26,9,34.6,-1.77,-1.1,30,20,-0.034,5.0,,,OK,False,21.4,Normal,,,,,What Could Stop PayPal Stock Over The Next Six Months?
+2026-12-08,07:09,AMZN,255.26,-2.75,4.53,-0.35,48.6,0.67,17,10,58.8,3.63,1.72,100,20,0.165,10.0,,,DEBIL,False,21.3,Normal,,,,,Prediction: This Will Be Amazon's Stock Price at the End of 2027
+2026-12-08,07:09,UNH,358.6,0.46,-11.57,2.86,44.2,0.65,22,12,54.5,-0.61,-1.06,39,20,0.0,0.0,,,OK,False,20.6,Normal,,,,,"UnitedHealth Group Incorporated (UNH) Stock Price, News, Quote & History"
+2026-12-08,07:09,META,650.6,0.67,11.48,3.06,55.1,1.06,19,10,52.6,-0.65,-0.67,75,20,0.039,20.0,,,OK,False,20.6,Normal,,,,,"Meta Stock May Have Lost Its Muse Pop, but the AI Agent Hasn’t Lost Momentum"
+2026-12-08,07:09,SBUX,109.24,-0.7,13.46,1.7,59.0,0.98,21,10,47.6,0.27,-0.21,45,20,0.035,0.0,,,OK,False,20.0,Normal,,,,,"SBUX Jul 2027 80.000 put (SBUX270716P00080000) Stock Price, News, Quote & History"
+2026-12-08,07:09,DIS,132.94,1.21,34.86,3.61,74.7,0.88,20,13,65.0,1.5,0.8,41,20,0.131,0.0,,,OK,False,20.0,Normal,,,,,"George Lucas Sold Star Wars to Disney and Took Almost Half the Price in Stock. Disney Just Raised Its Dividend 33%, and Those Shares Now Pay About $74 Million a Year"
+2026-12-08,07:09,MCD,284.07,1.96,2.07,4.36,65.2,0.83,16,7,43.8,0.15,-0.18,37,20,0.032,5.0,,,OK,False,20.0,Normal,,,,,"McDonald's Corporation (MCD) Stock Price, News, Quote & History"
+2026-12-08,07:09,AAPL,349.46,-0.42,20.47,1.97,50.9,0.71,12,8,66.7,2.97,0.94,76,20,0.161,10.0,,,OK,False,20.0,Normal,,,,,Apple Stock Is Expensive. Don’t Sell It.
+2026-12-08,07:09,COST,1096.73,0.59,16.77,2.99,65.5,0.69,8,5,62.5,0.46,1.32,100,20,0.161,15.0,,,OK,True,20.0,Normal,,,,,"Berkshire Hathaway Sold Its Costco Stake in 2020. Charlie Munger Kept His Own Shares and Said, ‘I’m Never Going to Sell a Share.’ Costco Just Paid Holders a $30 Special Dividend, Twice the Size of the Last One"
+2026-12-08,07:09,V,433.56,0.1,33.88,2.5,62.2,0.6,5,2,40.0,1.31,0.07,52,20,0.037,0.0,,,OK,False,20.0,Normal,,,,,"Visa Inc. (V) Stock Price, News, Quote & History"

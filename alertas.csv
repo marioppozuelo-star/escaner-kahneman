@@ -6,3 +6,5 @@ fecha_dia,hora,ticker,precio,ret_3d_pct,ret_6m_pct,exceso_3d_pct,rsi_14,ratio_vo
 2026-12-05,02:56,NVDA,138.81,-11.26,-33.29,-9.77,34.6,0.9,19,13,68.4,3.44,3.1,100,20,-0.429,55.0,,,OK,False,75.7,ALERTA,,,,,"NVIDIA Corporation (NVDA) stock price, news, quote and history"
 2026-12-05,02:56,CRM,180.23,-7.33,-0.84,-5.85,29.6,1.27,21,8,38.1,-1.49,-1.56,100,20,-0.434,55.0,,,OK,False,74.3,ALERTA,,,,,Salesforce Stock Slumps as Stronger Dollar Will Weigh on Results
 2026-12-05,02:56,MSFT,450.0,-5.35,9.71,-3.87,27.2,1.0,9,7,77.8,2.06,-0.19,100,20,-0.485,60.0,,,OK,False,68.1,ALERTA,,,,,Microsoft Stock Plunges: What's Going On?
+2026-12-08,07:09,TSLA,368.12,-13.3,-7.2,-10.9,43.1,2.29,28,13,46.4,1.12,0.13,100,20,-0.586,70.0,,,OK,False,85.8,ALERTA,,,,,Tesla's record $168 billion wipeout erases its entire SpaceX merger run
+2026-12-08,07:09,NVDA,130.87,-13.74,-36.97,-11.34,31.9,0.86,21,14,66.7,2.43,2.37,100,20,-0.47,55.0,,,OK,False,79.4,ALERTA,,,,,Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.
