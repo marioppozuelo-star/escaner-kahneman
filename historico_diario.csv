@@ -186,3 +186,28 @@ fecha_dia,hora,ticker,precio,ret_3d_pct,ret_6m_pct,exceso_3d_pct,rsi_14,ratio_vo
 2026-12-10,09:44,META,651.17,4.07,14.75,4.53,54.6,0.84,20,11,55.0,0.19,-0.06,100,20,-0.026,20.0,,,OK,False,21.1,Normal,,,,,Meta Platforms (META) Stock Sinks As Market Gains: Here's Why
 2026-12-10,09:44,DIS,133.17,2.41,33.74,2.87,75.0,0.88,20,13,65.0,1.5,0.8,52,20,0.064,5.0,,,OK,False,20.0,Normal,,,,,StoneX raises Walt Disney stock price target to $150 on holiday catalyst outlook
 2026-12-10,09:44,V,439.72,2.03,38.33,2.49,65.8,0.95,5,2,40.0,1.31,0.07,79,20,0.043,0.0,,,OK,False,20.0,Normal,,,,,"Trident Resources Corp. (ROCK.V) Stock Price, News, Quote & History"
+2026-12-11,10:56,ADBE,204.02,-5.07,0.0,-2.62,31.0,3.58,28,16,57.1,0.59,-0.73,100,20,-0.453,60.0,,,SIN_DATOS,False,69.2,Normal,,,,,"Adobe beats on Q4 earnings, but 2027 forecast disappoints as AI disruption worries linger"
+2026-12-11,10:56,CRM,169.42,-5.99,2.31,-3.54,26.3,1.32,21,8,38.1,-1.76,-1.9,100,20,-0.254,30.0,,,OK,False,61.1,Normal,,,,,CRM Stock Quote Price and Forecast
+2026-12-11,10:56,BA,158.04,-4.21,-27.85,-1.77,33.9,1.39,25,13,52.0,1.73,1.25,70,20,-0.482,55.0,,,OK,False,58.9,Normal,,,,,Boeing Layoffs Are Symptomatic of Its Issues. What Could Push the Stock Higher.
+2026-12-11,10:56,LULU,94.18,-2.8,-20.7,-0.35,37.4,1.59,32,15,46.9,-2.04,-2.38,100,20,-0.628,75.0,,,OK,False,57.9,Normal,,,,,"Lululemon stock falls as sales continue to decline, company cuts guidance"
+2026-12-11,10:56,NVDA,125.57,-4.05,-38.64,-1.6,31.1,0.72,21,14,66.7,4.27,3.66,100,20,-0.474,55.0,,,OK,False,56.2,Normal,,,,,"Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028."
+2026-12-11,10:56,MSFT,441.6,-3.7,13.45,-1.25,32.3,0.95,9,7,77.8,2.06,-0.19,100,20,-0.406,55.0,,,OK,False,51.1,Normal,,,,,"I'm 58, Took Microsoft's Buyout and Retire Dec. 31 With $400,000 of Company Stock in My 401(k). Should I Roll It Into an IRA?"
+2026-12-11,10:56,TSLA,347.87,-5.5,-14.41,-3.05,38.1,0.94,26,12,46.2,0.11,-0.95,100,20,-0.335,45.0,,,OK,False,50.6,Normal,,,,,Tesla Stock Is a Buy Again at This Price
+2026-12-11,10:56,JPM,303.18,-3.69,-4.57,-1.24,30.2,1.31,7,2,28.6,-1.88,-1.43,100,20,-0.28,35.0,,,DEBIL,False,50.5,Normal,,,,,JPMorgan Chase: Preferred Yields Now Rival Common Stock Earnings Yields
+2026-12-11,10:56,AMD,407.45,-4.95,-20.35,-2.51,41.1,0.68,23,12,52.2,0.81,0.11,100,20,-0.374,45.0,,,OK,False,47.9,Normal,,,,,AMD Stocks Rise 0.5% as Broadcom's 270% Custom Chip Growth Tests Merchant GPU Case
+2026-12-11,10:56,TGT,164.99,-7.67,23.81,-5.23,46.5,1.18,16,9,56.2,2.27,-0.01,100,20,-0.117,45.0,,,OK,False,46.3,Normal,,,,,Target Corporation (TGT) Stock Price and Data
+2026-12-11,10:56,UBER,60.55,-5.18,-12.06,-2.74,28.9,1.22,20,14,70.0,4.43,3.82,100,20,-0.027,25.0,,,OK,False,45.7,Normal,,,,,Uber (UBER) Stock Gets Fair Value Trim As Analysts Weigh Growth And AV Risks
+2026-12-11,10:56,GOOGL,271.98,-5.48,-24.28,-3.03,38.7,0.95,15,10,66.7,1.93,1.35,64,20,-0.189,25.0,,,DEBIL,False,44.0,Normal,,,,,"Alphabet (GOOGL) Stock Quotes, Company News And Chart Analysis"
+2026-12-11,10:56,PYPL,54.56,-5.67,32.02,-3.22,38.7,1.16,26,10,38.5,-1.65,-0.98,65,20,0.026,5.0,,,OK,False,38.4,Normal,,,,,"PayPal Holdings, Inc. Common Stock (PYPL) Stock Price and Data"
+2026-12-11,10:56,UNH,346.02,-3.51,-13.74,-1.06,38.2,0.96,22,12,54.5,-0.61,-1.06,54,20,-0.223,35.0,,,OK,False,38.4,Normal,,,,,UnitedHealth Group (UNH) Stock Gets Fair Value Trim After Guidance And Medicare Update
+2026-12-11,10:56,CRWD,234.57,-4.44,37.42,-1.99,48.3,0.7,19,11,57.9,3.64,3.26,100,20,-0.076,20.0,,,OK,False,30.6,Normal,,,,,Why Is Everyone Talking About CrowdStrike Stock Right Now?
+2026-12-11,10:56,SBUX,104.19,-4.62,2.3,-2.18,42.7,0.94,21,10,47.6,0.27,-0.21,50,20,0.006,15.0,,,OK,False,29.9,Normal,,,,,Starbucks Stock Just Hit a 20-Month High. Is Wall Street Getting Ahead of Itself?
+2026-12-11,10:56,NFLX,59.99,1.71,-25.33,4.16,44.9,0.97,26,14,53.8,1.16,1.32,91,20,-0.21,25.0,,,OK,False,28.8,Normal,,,,,Bill Ackman Recently Bought Netflix (NFLX) Stock. Should You?
+2026-12-11,10:56,AMZN,249.89,-2.1,4.75,0.34,44.5,0.82,17,10,58.8,3.63,1.72,100,20,-0.16,30.0,,,DEBIL,False,27.0,Normal,,,,,Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context
+2026-12-11,10:56,AAPL,341.43,-2.3,17.47,0.15,42.9,0.97,12,8,66.7,2.97,0.94,100,20,-0.105,15.0,,,OK,False,26.0,Normal,,,,,AAPL Stock Quote Price and Forecast
+2026-12-11,10:56,NKE,34.09,-0.29,-22.44,2.15,42.5,1.07,28,11,39.3,-0.62,-1.13,74,20,0.069,15.0,,,OK,False,22.6,Normal,,,,,Nike (NKE) Stock May Be Reasonable As Moodys Cuts Its Rating
+2026-12-11,10:56,MCD,283.32,-0.26,0.88,2.18,63.4,0.77,16,7,43.8,0.15,-0.18,49,20,-0.048,20.0,,,OK,False,22.0,Normal,,,,,McDonald's: Improving U.S. Sales Trends And Global Growth Opportunities Make It Attractive
+2026-12-11,10:56,COST,1066.32,-2.77,11.94,-0.33,52.3,1.07,8,5,62.5,0.53,1.53,100,20,0.251,15.0,,,OK,False,21.9,Normal,,,,,Costco Earnings Rise Above Views On Surging Sales
+2026-12-11,10:56,DIS,132.41,-0.4,33.37,2.05,72.1,1.02,20,13,65.0,1.5,0.8,45,20,0.119,0.0,,,OK,False,20.2,Normal,,,,,DIS Stock Quote Price and Forecast
+2026-12-11,10:56,META,649.34,-0.19,14.72,2.25,54.0,1.01,20,11,55.0,0.19,-0.06,100,20,0.166,10.0,,,OK,False,20.1,Normal,,,,,Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over?
+2026-12-11,10:56,V,430.51,-0.7,34.03,1.74,56.7,0.73,5,2,40.0,1.31,0.07,95,20,0.0,0.0,,,OK,False,20.0,Normal,,,,,"Gold Reserve Ltd. (GRZ.V) Stock Price, News, Quote & History"
