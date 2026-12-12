@@ -211,3 +211,28 @@ fecha_dia,hora,ticker,precio,ret_3d_pct,ret_6m_pct,exceso_3d_pct,rsi_14,ratio_vo
 2026-12-11,10:56,DIS,132.41,-0.4,33.37,2.05,72.1,1.02,20,13,65.0,1.5,0.8,45,20,0.119,0.0,,,OK,False,20.2,Normal,,,,,DIS Stock Quote Price and Forecast
 2026-12-11,10:56,META,649.34,-0.19,14.72,2.25,54.0,1.01,20,11,55.0,0.19,-0.06,100,20,0.166,10.0,,,OK,False,20.1,Normal,,,,,Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over?
 2026-12-11,10:56,V,430.51,-0.7,34.03,1.74,56.7,0.73,5,2,40.0,1.31,0.07,95,20,0.0,0.0,,,OK,False,20.0,Normal,,,,,"Gold Reserve Ltd. (GRZ.V) Stock Price, News, Quote & History"
+2026-12-12,11:12,CRM,164.55,-10.27,0.18,-7.64,24.3,1.17,21,8,38.1,-1.76,-1.9,100,20,-0.142,25.0,,,OK,False,71.3,Normal,,,,,Salesforce Is Now the Cheapest Stock in Its Peer Group After a 21% Sell-Off
+2026-12-12,11:12,ADBE,207.89,-5.75,0.74,-3.12,35.1,1.83,28,16,57.1,0.59,-0.73,100,20,-0.314,50.0,,,SIN_DATOS,False,60.5,Normal,,,,,Adobe stock sinks as 2027 revenue forecast disappoints
+2026-12-12,11:12,UBER,60.37,-3.22,-17.13,-0.59,28.5,1.7,20,14,70.0,4.43,3.82,100,20,-0.313,50.0,,,OK,False,54.6,Normal,,,,,"Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade"
+2026-12-12,11:12,CRWD,231.4,-10.04,33.58,-7.41,47.2,0.76,19,11,57.9,3.64,3.26,100,20,-0.014,10.0,,,OK,False,48.4,Normal,,,,,CrowdStrike (CRWD) Stock Gets Fair Value Bump As Zscaler Deal Debate Builds
+2026-12-12,11:12,GOOGL,268.85,-5.52,-27.11,-2.88,37.2,1.21,15,10,66.7,1.93,1.35,68,20,-0.226,30.0,,,DEBIL,False,48.2,Normal,,,,,Why Alphabet Stock Dropped on Friday
+2026-12-12,11:12,LULU,95.68,-0.46,-17.67,2.17,40.1,1.28,32,15,46.9,-2.04,-2.38,100,20,-0.475,60.0,,,OK,False,46.3,Normal,,,,,"Lululemon stock falls as sales continue to decline, company cuts guidance"
+2026-12-12,11:12,TGT,164.3,-5.4,25.2,-2.77,45.6,0.67,16,9,56.2,2.27,-0.01,100,20,-0.36,45.0,,,OK,False,45.4,Normal,,,,,Target Corporation (TGT) Stock Price and Data
+2026-12-12,11:12,TSLA,349.17,-4.26,-15.07,-1.63,38.6,0.89,26,12,46.2,0.11,-0.95,100,20,-0.334,50.0,,,OK,False,44.8,Normal,,,,,Tesla Stock Is Having a Terrible Week but It’s Worth Buying at This Level
+2026-12-12,11:12,BA,159.87,-2.47,-30.17,0.16,37.2,1.03,25,13,52.0,1.73,1.25,63,20,-0.369,45.0,,,OK,False,41.5,Normal,,,,,Southwest Is About to Get Its First 737 MAX 7 After Years of Delays. Here's Why That 1 Delivery Matters So Much for Boeing Stock.
+2026-12-12,11:12,UNH,341.69,-5.5,-15.82,-2.87,36.4,0.99,22,12,54.5,-0.61,-1.06,50,20,-0.081,20.0,,,OK,False,40.6,Normal,,,,,"UnitedHealth Group Incorporated (UNH) Stock Price, News, Quote & History"
+2026-12-12,11:12,NVDA,127.53,-1.79,-39.81,0.84,32.6,0.74,21,14,66.7,4.27,3.66,100,20,-0.244,35.0,,,OK,False,39.5,Normal,,,,,Nvidia stock pops as chip sector attempts to rebound
+2026-12-12,11:12,SBUX,102.76,-5.33,2.33,-2.7,39.4,1.0,21,10,47.6,0.27,-0.21,47,20,-0.065,15.0,,,OK,False,37.0,Normal,,,,,Starbucks Corp. stock underperforms Friday when compared to competitors
+2026-12-12,11:12,AAPL,338.65,-4.35,14.43,-1.72,40.6,0.99,12,8,66.7,2.97,0.94,100,20,-0.116,20.0,,,OK,False,34.6,Normal,,,,,Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027?
+2026-12-12,11:12,JPM,302.9,-2.77,-4.26,-0.14,30.1,1.12,7,2,28.6,-1.88,-1.43,100,20,0.088,25.0,,,DEBIL,False,32.9,Normal,,,,,JPMorgan Chase (JPM) Loses Daniel Pinto As Jamie Dimon Successor Search Continues
+2026-12-12,11:12,NFLX,61.89,4.09,-24.22,6.72,52.5,1.64,26,14,53.8,1.16,1.32,100,20,-0.104,30.0,,,OK,False,30.7,Normal,,,,,Why Netflix Stock Scored a 4.5% Jump Today
+2026-12-12,11:12,META,687.34,4.04,15.91,6.68,62.5,1.52,20,11,55.0,0.19,-0.06,100,20,-0.108,35.0,,,OK,False,29.7,Normal,,,,,"Meta Stock Jumps As JPMorgan Names It Among Top Internet Picks For 2027, Muse Tops EU App Store Charts"
+2026-12-12,11:12,AMZN,252.39,-2.71,2.59,-0.08,46.7,0.85,17,10,58.8,3.63,1.72,100,20,-0.219,35.0,,,DEBIL,False,29.4,Normal,,,,,Amazon Stock Is Down 9% From Its High. Here's the Price at Which I'd Buy.
+2026-12-12,11:12,MSFT,439.91,-7.75,10.46,-5.12,31.9,0.99,9,7,77.8,2.06,-0.19,0,0,0.0,0.0,,,OK,False,29.0,Normal,,,,,
+2026-12-12,11:12,NKE,34.16,-0.64,-22.75,1.99,42.8,0.69,28,11,39.3,-0.62,-1.13,75,20,-0.143,35.0,,,OK,False,27.6,Normal,,,,,Nike Stock Fell 44% in 2026. Is It a Buy for 2027?
+2026-12-12,11:12,COST,1048.88,-3.41,10.44,-0.77,46.2,0.97,8,5,62.5,0.53,1.53,100,20,-0.058,25.0,,,OK,False,25.3,Normal,,,,,"Costco Stock Falls As Investors Digest Earnings Beat, Surging Sales"
+2026-12-12,11:12,AMD,420.28,0.32,-23.2,2.95,43.2,0.63,23,12,52.2,0.81,0.11,100,20,-0.052,25.0,,,OK,False,23.5,Normal,,,,,Prediction: This Will Be AMD's Stock Price by the End of 2027
+2026-12-12,11:12,MCD,283.78,0.15,0.58,2.78,63.9,0.86,16,7,43.8,0.15,-0.18,51,20,-0.071,10.0,,,OK,False,23.0,Normal,,,,,"McDonald's Corporation (MDO.F) Stock Price, News, Quote & History"
+2026-12-12,11:12,PYPL,55.49,-2.84,31.23,-0.2,43.1,0.85,26,10,38.5,-1.65,-0.98,47,20,0.047,0.0,,,OK,False,22.2,Normal,,,,,PYPL Stock Quote Price and Forecast
+2026-12-12,11:12,DIS,131.7,-1.03,30.5,1.6,69.4,0.68,20,13,65.0,1.5,0.8,42,20,0.054,10.0,,,OK,False,20.0,Normal,,,,,"Should You Buy Disney Stock With $1,000 in December?"
+2026-12-12,11:12,V,429.4,-1.84,33.1,0.79,55.7,0.93,5,2,40.0,1.31,0.07,94,20,0.047,0.0,,,OK,False,20.0,Normal,,,,,Visa (V) Stock Sees Modest Fair Value Lift After Higher Analyst Targets
