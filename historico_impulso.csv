@@ -224,3 +224,28 @@ fecha_dia,hora,ticker,precio,ret_1d_pct,ret_2d_pct,exceso_2d_pct,rsi_14,sobre_sm
 2026-12-12,11:13,HOOD,67.13,-2.99,-9.71,-7.03,39.2,False,0.83,-46.2,25,13,52.0,1.33,0.62,0.43,89,20,-0.198,0.0,,,OK,False,10.0,Normal,,,,,Robinhood Trails Binance in Tokenized Stocks Despite Building the Retail Trading Boom
 2026-12-12,11:13,TSM,330.97,2.07,-2.76,-0.08,39.6,False,0.76,-31.7,16,8,50.0,0.84,1.36,0.87,88,20,-0.012,20.0,,,OK,False,10.0,Normal,,,,,TSMC (TSM) Exceeds Market Returns: Some Facts to Consider
 2026-12-12,11:13,MRVL,148.86,2.54,-3.26,-0.58,45.0,True,0.65,-52.9,24,12,50.0,-0.03,1.61,1.29,29,20,-0.096,5.0,,,OK,False,10.0,Normal,,,,,Intel vs. Marvell Technology: Which Technology Stock Is a Better Buy for 2027?
+2026-12-15,15:29,SHOP,170.72,3.95,5.85,7.22,66.1,True,0.27,-4.7,25,14,56.0,1.49,0.15,-0.12,31,20,0.138,25.0,,,OK,False,60.5,Normal,,,,,Shopify (SHOP) Stock Looks Overvalued Despite Strong Cash Flow Growth
+2026-12-15,15:29,TSLA,370.53,2.2,6.12,7.49,46.9,False,0.36,-24.4,13,6,46.2,1.21,2.05,0.8,100,20,0.352,55.0,,,OK,False,54.1,Normal,,,,,Tesla stock jumps after EU votes to approve Assisted Driving
+2026-12-15,15:29,NET,335.46,7.68,8.41,9.78,52.9,True,0.73,-12.6,27,13,48.1,0.84,-0.11,-0.54,100,20,0.286,40.0,,,OK,False,53.7,Normal,,,,,Why Is Cloudflare Stock Surging Today?
+2026-12-15,15:29,DDOG,178.5,1.42,7.95,9.32,46.3,True,0.16,-39.1,24,13,54.2,0.04,0.63,0.23,45,20,0.103,25.0,,,OK,False,44.1,Normal,,,,,Should You Buy Datadog Stock Now Or Wait?
+2026-12-15,15:29,AVGO,352.3,1.2,0.43,1.8,57.6,True,0.18,-26.6,19,6,31.6,1.22,-1.1,-0.63,100,20,0.098,25.0,,,OK,False,36.9,Normal,,,,,Why Is Broadcom Stock Gaining Tuesday?
+2026-12-15,15:29,MRVL,152.07,3.09,2.15,3.52,46.9,True,0.17,-51.9,24,12,50.0,-0.03,1.61,1.29,34,20,0.183,30.0,,,OK,False,34.9,Normal,,,,,ADI vs. MRVL: Which AI Semiconductor Stock Has the Edge Now?
+2026-12-15,15:29,DIS,131.85,-0.27,0.11,1.48,68.8,True,0.18,-1.0,14,9,64.3,-0.29,0.22,0.28,47,20,0.052,10.0,,,OK,False,34.5,Normal,,,,,Disney stock hits 52-week high at $134.13 By Investing.com
+2026-12-15,15:29,PANW,439.0,2.06,-0.19,1.18,60.6,True,0.15,-6.8,18,10,55.6,1.48,2.05,1.47,75,20,0.078,10.0,,,OK,False,34.0,Normal,,,,,"Is Trending Stock Palo Alto Networks, Inc. (PANW) a Buy Now?"
+2026-12-15,15:29,ARM,160.63,5.75,2.34,3.72,43.7,False,0.22,-63.4,22,10,45.5,5.31,2.87,2.75,45,20,-0.066,15.0,,,OK,False,28.6,Normal,,,,,"Arm Holdings plc (ARM) stock price, news, quote and history"
+2026-12-15,15:29,SBUX,103.67,-0.73,0.88,2.25,42.9,False,0.14,-5.8,12,7,58.3,-0.14,0.53,-1.35,43,20,0.059,20.0,,,OK,False,23.6,Normal,,,,,Hershey vs. Starbucks: Analysts See More Upside for One Stock in 2027
+2026-12-15,15:29,AMZN,255.22,0.77,1.12,2.49,49.2,False,0.18,-10.1,15,9,60.0,0.68,0.61,-0.39,86,20,0.019,15.0,,,OK,False,23.2,Normal,,,,,Amazon stock forecast 2027: Why one Wall Street bank sees big gains as AWS AI growth accelerates
+2026-12-15,15:29,META,668.01,1.35,-2.74,-1.37,56.5,True,0.22,-14.0,12,9,75.0,1.08,1.94,1.78,100,20,-0.064,15.0,,,OK,False,21.2,Normal,,,,,Is Meta Stock Paying You Enough For The Swings?
+2026-12-15,15:29,PLTR,178.95,1.74,-0.49,0.88,52.5,True,0.12,-14.4,28,14,50.0,0.76,0.51,0.17,58,20,0.091,15.0,,,OK,False,19.3,Normal,,,,,Palantir Stock Just Caught 2 More Bullish Calls. It’s a Hot AI Play Again.
+2026-12-15,15:29,NKE,34.1,-1.22,-0.18,1.19,43.0,False,0.13,-47.8,11,7,63.6,0.44,0.29,-0.46,39,20,0.062,15.0,,,OK,True,18.4,Normal,,,,,"NIKE, Inc. (NKE) Stock Price, News, Quote & History"
+2026-12-15,15:29,CRWD,230.05,1.19,-0.58,0.79,46.9,False,0.17,-17.5,20,9,45.0,-0.19,-0.29,-0.4,59,20,-0.049,10.0,,,OK,False,14.0,Normal,,,,,CRWD vs. NET: Which Cybersecurity Stock Should You Buy Right Now?
+2026-12-15,15:29,TSM,319.52,-1.14,-3.46,-2.09,36.8,False,0.18,-34.0,16,8,50.0,0.84,1.36,0.87,61,20,0.072,20.0,,,OK,False,12.9,Normal,,,,,"Taiwan Semiconductor Manufacturing Company Limited (TSM) Stock Price, News, Quote & History"
+2026-12-15,15:29,HOOD,65.42,-2.29,-2.55,-1.18,37.3,False,0.17,-47.5,25,13,52.0,1.33,0.62,0.43,82,20,0.052,10.0,,,OK,False,12.1,Normal,,,,,Robinhood CEO Vlad Tenev Gives Away $69 Million in HOOD Stock
+2026-12-15,15:29,UBER,58.54,-2.81,-3.03,-1.66,24.3,False,0.2,-33.2,23,9,39.1,0.62,0.48,0.52,42,20,0.013,10.0,,,OK,False,10.5,Normal,,,,,"Uber Technologies, Inc. (UBER.NE) Stock Price, News, Quote & History"
+2026-12-15,15:29,PYPL,53.7,-1.27,-3.23,-1.86,37.4,False,0.15,-13.4,14,7,50.0,0.15,-0.19,-0.73,38,20,0.008,5.0,,,OK,False,10.3,Normal,,,,,"PayPal Holdings, Inc. (PYPL) Stock Price, News, Quote & History"
+2026-12-15,15:29,NVDA,121.07,-2.06,-5.07,-3.7,30.1,False,0.25,-49.3,12,7,58.3,1.38,2.74,2.72,100,20,-0.276,5.0,,,OK,False,10.0,Normal,,,,,What Is Going On With NVIDIA Stock on Tuesday?
+2026-12-15,15:29,AMD,409.7,0.29,-2.52,-1.15,41.9,False,0.17,-36.9,18,8,44.4,-0.8,-1.29,-0.86,100,20,-0.101,10.0,,,OK,False,10.0,Normal,,,,,Price Prediction: AMD Stock Will Hit $500 on This Date
+2026-12-15,15:29,NFLX,58.09,-2.22,-6.14,-4.77,40.2,False,0.2,-46.1,15,10,66.7,2.43,2.82,3.24,82,20,-0.189,15.0,,,OK,False,10.0,Normal,,,,,Can Netflix Stock Jump 50%?
+2026-12-15,15:29,SPOT,607.01,-2.04,-4.25,-2.88,47.4,False,0.24,-6.4,20,8,40.0,-1.32,-1.48,-2.06,56,20,-0.132,0.0,,,OK,False,10.0,Normal,,,,,"Spotify Technology S.A. (639.F) Stock Price, News, Quote & History"
+2026-12-15,15:29,COIN,90.81,-4.1,-6.9,-5.52,33.5,False,0.23,-64.5,22,14,63.6,3.23,3.82,3.26,100,20,-0.21,0.0,,,DEBIL,False,10.0,Normal,,,,,Why Bitcoin and Crypto Stocks Are Missing Out on the Tech Rebound
+2026-12-15,15:29,DASH,168.42,-2.31,-2.29,-0.92,46.3,True,0.09,-28.9,19,13,68.4,-0.29,1.64,0.49,46,20,-0.044,0.0,,,OK,False,10.0,Normal,,,,,"DoorDash, Inc. (DASH) stock price, news, quote and history"

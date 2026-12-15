@@ -236,3 +236,28 @@ fecha_dia,hora,ticker,precio,ret_3d_pct,ret_6m_pct,exceso_3d_pct,rsi_14,ratio_vo
 2026-12-12,11:12,PYPL,55.49,-2.84,31.23,-0.2,43.1,0.85,26,10,38.5,-1.65,-0.98,47,20,0.047,0.0,,,OK,False,22.2,Normal,,,,,PYPL Stock Quote Price and Forecast
 2026-12-12,11:12,DIS,131.7,-1.03,30.5,1.6,69.4,0.68,20,13,65.0,1.5,0.8,42,20,0.054,10.0,,,OK,False,20.0,Normal,,,,,"Should You Buy Disney Stock With $1,000 in December?"
 2026-12-12,11:12,V,429.4,-1.84,33.1,0.79,55.7,0.93,5,2,40.0,1.31,0.07,94,20,0.047,0.0,,,OK,False,20.0,Normal,,,,,Visa (V) Stock Sees Modest Fair Value Lift After Higher Analyst Targets
+2026-12-15,15:28,BA,151.79,-3.95,-32.73,-2.88,30.7,0.23,25,12,48.0,0.91,0.55,100,20,-0.536,65.0,-1.63,3.39,OK,False,63.1,Normal,,,,,Why Boeing Stock Dropped on Monday
+2026-12-15,15:28,JPM,290.83,-4.07,-11.95,-2.99,23.9,0.25,6,1,16.7,-2.31,-1.58,100,20,-0.356,60.0,,,DEBIL,False,61.0,Normal,,,,,JPMorgan says the Fed is the biggest risk as stocks face a potential 20% wipeout
+2026-12-15,15:28,CRM,162.7,-3.97,5.14,-2.89,23.5,0.18,21,8,38.1,-1.76,-1.9,61,20,-0.045,10.0,,,OK,False,47.7,Normal,,,,,How Has The Story Behind Salesforce Stock Changed?
+2026-12-15,15:28,MSFT,430.27,-2.57,13.99,-1.49,30.3,0.18,9,7,77.8,2.06,-0.19,100,20,-0.152,25.0,,,OK,False,42.9,Normal,,,,,Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next.
+2026-12-15,15:28,COST,1025.86,-3.79,9.56,-2.72,39.4,0.12,8,6,75.0,1.98,2.1,100,20,-0.151,30.0,,,OK,False,40.7,Normal,,,,,Costco (COST) Members Keep Renewing. Is the Stock Worth Its Premium Price?
+2026-12-15,15:28,AAPL,329.28,-3.56,11.44,-2.48,34.1,0.18,12,8,66.7,2.97,0.94,100,20,0.047,0.0,,,OK,False,37.5,Normal,,,,,Apple stock is not cheap. Why it's still worth it in a market looking for value
+2026-12-15,15:28,ADBE,199.41,-2.26,1.59,-1.18,30.6,0.34,28,16,57.1,0.59,-0.73,100,20,0.11,15.0,,,SIN_DATOS,False,35.2,Normal,,,,,Adobe: The Market Cropped Too Much
+2026-12-15,15:28,GOOGL,266.56,-1.99,-26.62,-0.91,36.1,0.12,15,10,66.7,1.93,1.35,48,20,-0.025,25.0,,,DEBIL,False,31.1,Normal,,,,,"Amazon, Google unlikely to dump Anthropic stock despite massive lockup expiration"
+2026-12-15,15:28,TGT,162.8,-1.32,29.26,-0.25,43.7,0.11,17,9,52.9,1.9,-0.11,100,20,-0.142,30.0,,,OK,False,27.8,Normal,,,,,"Here's How Much Income $10,000 in Target Stock Pays Each Year"
+2026-12-15,15:28,NVDA,121.16,-3.51,-40.64,-2.43,30.2,0.25,21,14,66.7,3.01,2.68,100,20,-0.276,40.0,0.35,0.0,OK,False,27.1,Normal,,,,,Will Nvidia Stock Rebound in 2027 After Getting Crushed? Here’s What History Says.
+2026-12-15,15:28,AMD,409.77,0.57,-20.04,1.65,41.9,0.17,25,13,52.0,1.39,0.63,100,20,-0.101,25.0,,,OK,False,26.5,Normal,,,,,Price Prediction: AMD Stock Will Hit $500 on This Date
+2026-12-15,15:28,LULU,91.22,-3.14,-18.38,-2.06,35.1,0.16,32,16,50.0,-1.6,-2.09,57,20,-0.324,40.0,0.38,-1.08,OK,False,23.2,Normal,,,,,"Lululemon Athletica Inc. (LULU) stock price, news, quote and history"
+2026-12-15,15:28,V,424.09,-1.49,28.84,-0.41,50.7,0.16,5,2,40.0,1.31,0.07,67,20,-0.025,5.0,,,OK,False,22.6,Normal,,,,,"First Atlantic Nickel & Cobalt Corp. (FAN.V) Stock Price, News, Quote & History"
+2026-12-15,15:28,UBER,58.68,-3.09,-17.25,-2.01,24.6,0.2,21,14,66.7,3.55,3.09,49,20,0.013,10.0,1.11,-1.57,OK,False,22.5,Normal,,,,,"Uber Technologies, Inc. (UBER.TO) Stock Price, News, Quote & History"
+2026-12-15,15:28,NFLX,58.1,-3.14,-24.5,-2.06,40.3,0.19,26,14,53.8,1.16,1.32,96,20,-0.189,35.0,-0.44,0.42,OK,False,22.4,Normal,,,,,Can Netflix Stock Jump 50%?
+2026-12-15,15:28,META,668.16,2.98,17.9,4.06,56.5,0.22,20,11,55.0,0.19,-0.06,100,20,-0.054,20.0,,,OK,False,22.2,Normal,,,,,Is Meta Stock Paying You Enough For The Swings?
+2026-12-15,15:28,AMZN,255.15,2.1,7.43,3.18,49.1,0.18,17,10,58.8,3.63,1.72,96,20,0.019,15.0,,,DEBIL,False,20.0,Normal,,,,,Amazon stock forecast 2027: Why one Wall Street bank sees big gains as AWS AI growth accelerates
+2026-12-15,15:28,TSLA,370.3,6.45,-6.58,7.53,46.9,0.36,27,13,48.1,1.43,0.09,100,20,0.4,5.0,,,OK,False,20.0,Normal,,,,,Tesla stock jumps after EU votes to approve Assisted Driving
+2026-12-15,15:28,UNH,339.08,-2.01,-14.06,-0.93,35.2,0.07,22,12,54.5,-0.61,-1.06,45,20,-0.125,35.0,-0.77,0.0,OK,False,17.8,Normal,,,,,UnitedHealth Defeats DOJ’s $2.1 Billion Medicare Fraud Case
+2026-12-15,15:28,PYPL,53.75,-1.48,28.36,-0.41,37.5,0.14,26,9,34.6,-1.77,-1.1,51,20,-0.063,10.0,-0.86,-0.53,OK,False,13.0,Normal,,,,,"PayPal Holdings, Inc. (PYPL) Stock Price, News, Quote & History"
+2026-12-15,15:28,CRWD,229.69,-2.08,34.53,-1.0,46.8,0.17,19,11,57.9,1.69,1.94,83,20,-0.035,10.0,-0.75,0.05,OK,False,8.9,Normal,,,,,"CrowdStrike Holdings, Inc. (CRWD) Stock Price, News, Quote & History"
+2026-12-15,15:28,SBUX,103.57,-0.6,4.97,0.48,42.7,0.13,20,10,50.0,0.69,-0.2,44,20,0.079,5.0,-0.18,-0.69,OK,False,2.6,Normal,,,,,Hershey vs. Starbucks: Analysts See More Upside for One Stock in 2027
+2026-12-15,15:28,DIS,131.84,-0.43,31.72,0.65,68.7,0.18,20,13,65.0,1.5,0.8,45,20,0.074,10.0,-0.4,-0.66,OK,False,2.0,Normal,,,,,DIS Stock Quote Price and Forecast
+2026-12-15,15:28,MCD,284.73,0.5,1.74,1.58,62.4,0.16,16,7,43.8,0.15,-0.18,41,20,-0.024,15.0,-0.19,-0.26,OK,False,1.5,Normal,,,,,"Here's How Much $5,000 in McDonald's Stock Could Pay You in Dividends Over the Next 10 Years"
+2026-12-15,15:28,NKE,34.15,0.19,-21.0,1.27,43.2,0.13,27,11,40.7,-0.49,-1.3,47,20,0.062,5.0,2.04,-0.29,OK,True,1.3,Normal,,,,,"NIKE, Inc. (NKE) Stock Price, News, Quote & History"
