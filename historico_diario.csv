@@ -286,3 +286,28 @@ fecha_dia,hora,ticker,precio,ret_3d_pct,ret_6m_pct,exceso_3d_pct,rsi_14,ratio_vo
 2026-12-16,09:31,DIS,,,,,70.2,1.1,20,13,65.0,1.5,0.8,37,20,0.192,20.0,1.01,-1.32,OK,False,1.0,Normal,,,,,Disney Stock In Profit-Taking Zone After Two Bull Calls On Wall Street
 2026-12-16,09:31,TGT,,,,,43.8,0.7,16,9,56.2,2.27,-0.01,100,20,0.051,20.0,0.47,0.0,OK,False,0.9,Normal,,,,,"In this stock market, I’d rather target a 6.8% yield than chase AI hype"
 2026-12-16,09:31,TSLA,,,,,44.0,0.86,26,13,50.0,0.54,-0.58,100,20,0.392,0.0,2.18,0.0,OK,False,0.8,Normal,,,,,Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?
+2026-12-17,01:48,BA,,,,,28.9,1.59,25,12,48.0,0.91,0.55,100,20,-0.603,70.0,-1.44,1.77,OK,False,57.9,Normal,,,,,Trump Says China Ordered 250 Boeing Jets. Boeing Stock Hit a 52-Week Low Anyway
+2026-12-17,01:48,UBER,,,,,22.7,1.89,21,14,66.7,3.55,3.09,100,20,-0.388,50.0,-2.4,0.8,OK,False,51.6,Normal,,,,,Uber snaps record losing streak as robotaxi pressure drags on the stock
+2026-12-17,01:48,CRM,,,,,22.8,1.55,22,8,36.4,-2.46,-2.28,100,20,-0.322,45.0,-0.27,0.61,OK,False,36.0,Normal,,,,,"Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns"
+2026-12-17,01:48,MSFT,,,,,27.8,1.12,10,7,70.0,0.74,-0.61,100,20,-0.372,45.0,-0.53,0.33,OK,False,29.4,Normal,,,,,"$10,000 in Microsoft Stock vs. $10,000 in Tesla: Which Could Be Worth More by 2030?"
+2026-12-17,01:48,UNH,,,,,34.6,0.85,22,12,54.5,-0.61,-1.06,100,20,0.084,25.0,1.17,1.99,OK,False,27.7,Normal,,,,,UnitedHealth Stock Dips on Disappointing FY27 Revenue Guidance
+2026-12-17,01:48,DIS,,,,,61.1,1.6,20,13,65.0,1.5,0.8,69,20,0.046,35.0,-0.79,1.55,OK,False,25.5,Normal,,,,,Wall Street analyst sounds the alarm on Disney after dismal 'Avengers: Doomsday' reviews roll in
+2026-12-17,01:48,LULU,,,,,34.4,0.84,31,15,48.4,-1.7,-2.3,100,20,-0.306,35.0,0.48,0.97,OK,False,25.3,Normal,,,,,"Lululemon's New CEO Just Called 2027 a ""Reset Year."" Is the Stock a Buy Under $100?"
+2026-12-17,01:48,SBUX,,,,,41.2,1.35,20,10,50.0,0.69,-0.2,78,20,-0.061,25.0,-1.4,0.9,OK,False,23.9,Normal,,,,,Starbucks (SBUX) Stock Sinks As Market Gains: What You Should Know
+2026-12-17,01:48,NVDA,,,,,29.5,0.92,21,14,66.7,4.08,3.51,100,20,-0.326,50.0,-0.14,0.29,OK,False,23.4,Normal,,,,,"Letitia James, NY Attorney General, Opens Nvidia Investigation"
+2026-12-17,01:48,JPM,,,,,23.7,1.35,7,1,14.3,-1.99,-1.25,100,20,-0.169,20.0,0.03,0.0,DEBIL,False,22.7,Normal,,,,,"Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement"
+2026-12-17,01:48,GOOGL,,,,,34.2,0.9,15,10,66.7,1.93,1.35,64,20,-0.127,30.0,-0.71,0.35,DEBIL,False,18.3,Normal,,,,,"Google Cloud Hits $30.7B, Up 103%: Alphabet vs Meta"
+2026-12-17,01:48,AAPL,,,,,33.1,1.29,12,8,66.7,2.97,0.94,100,20,0.117,20.0,1.5,0.52,OK,False,17.0,Normal,,,,,"Apple Scales Back Vision Pro Sales, Raising Doubts About Headset’s Future"
+2026-12-17,01:48,NKE,,,,,41.7,0.99,27,11,40.7,-0.49,-1.3,75,20,-0.155,25.0,-0.1,0.97,OK,True,16.5,Normal,,,,,Nike Stock Earnings Outlook Signals More Downside Ahead
+2026-12-17,01:48,COST,,,,,36.1,0.95,8,6,75.0,1.98,2.1,100,20,-0.016,30.0,-0.72,0.58,OK,False,16.5,Normal,,,,,Costco (COST) Stock Looks Overvalued Following Its 101% Run
+2026-12-17,01:48,ADBE,,,,,30.0,0.95,28,16,57.1,1.03,-0.5,100,20,0.015,5.0,0.4,0.38,SIN_DATOS,False,15.1,Normal,,,,,Is Adobe Stock a Buy Under $200?
+2026-12-17,01:48,TGT,,,,,38.9,0.87,17,9,52.9,1.9,-0.11,100,20,-0.255,50.0,-0.81,0.0,OK,False,15.0,Normal,,,,,Morgan Stanley gives $175 price target for Anthropic as top AI stock pick for 2027
+2026-12-17,01:48,MCD,,,,,59.1,1.38,16,7,43.8,0.15,-0.18,55,20,-0.086,25.0,-0.61,0.48,OK,False,13.8,Normal,,,,,McDonald's Corp. stock outperforms competitors despite losses on the day
+2026-12-17,01:48,NFLX,,,,,41.5,1.32,25,15,60.0,2.55,2.3,100,20,-0.033,20.0,1.23,0.54,OK,False,12.1,Normal,,,,,Buy Netflix Stock. Its Too Cheap—and Can Gain 80% Over the Next Year.
+2026-12-17,01:48,PYPL,,,,,35.6,1.35,26,10,38.5,-1.65,-0.98,61,20,0.006,5.0,0.64,-0.09,OK,False,10.6,Normal,,,,,Paypal (PYPL) Stock Moves 1.17%: What You Should Know
+2026-12-17,01:48,V,,,,,45.3,1.13,5,2,40.0,1.31,0.07,82,20,0.0,0.0,-0.51,0.22,OK,False,6.0,Normal,,,,,V Stock Quote Price and Forecast
+2026-12-17,01:48,CRWD,,,,,47.6,0.64,18,11,61.1,2.19,2.03,100,20,0.141,5.0,0.29,0.58,OK,False,5.8,Normal,,,,,CRWD Stock Quote Price and Forecast
+2026-12-17,01:48,META,,,,,54.2,0.86,20,11,55.0,0.19,-0.06,100,20,0.205,0.0,2.16,0.57,OK,False,5.7,Normal,,,,,"Google Cloud Hits $30.7B, Up 103%: Alphabet vs Meta"
+2026-12-17,01:48,AMZN,,,,,45.5,1.16,17,10,58.8,3.63,1.72,100,20,0.015,20.0,0.38,0.4,DEBIL,False,5.6,Normal,,,,,Prediction: Amazon Stock Will Be Worth This Much by the End of 2027
+2026-12-17,01:48,AMD,,,,,43.0,0.86,24,12,50.0,1.07,0.25,100,20,-0.03,25.0,0.53,0.0,OK,False,2.2,Normal,,,,,Why Advanced Micro Devices Stock Is Up Today
+2026-12-17,01:48,TSLA,,,,,45.4,0.76,27,13,48.1,1.71,0.25,100,20,0.12,20.0,0.86,0.0,OK,False,0.0,Normal,,,,,Tesla Stock Wavers As Elon Musk Endorses Optimus Cleaning Crews For Cybercabs

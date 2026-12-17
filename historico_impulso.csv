@@ -274,3 +274,28 @@ fecha_dia,hora,ticker,precio,ret_1d_pct,ret_2d_pct,exceso_2d_pct,rsi_14,sobre_sm
 2026-12-16,09:32,COIN,,,,,35.5,False,0.95,,22,14,63.6,3.23,3.82,3.26,100,20,-0.179,10.0,0.11,0.0,DEBIL,False,0.4,Normal,,,,,Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading
 2026-12-16,09:32,NVDA,,,,,31.1,False,0.88,,12,7,58.3,1.38,2.74,2.72,100,20,-0.584,5.0,-2.09,0.0,OK,False,0.0,Normal,,,,,Where Will Nvidia Stock Be in 3 Years?
 2026-12-16,09:32,PYPL,,,,,39.5,False,0.85,,14,7,50.0,0.15,-0.19,-0.73,46,20,-0.034,0.0,-0.74,-0.03,OK,False,0.0,Normal,,,,,What Could Send PayPal Stock Higher?
+2026-12-17,01:50,SHOP,,,,,65.0,False,2.03,,25,14,56.0,1.49,0.15,-0.12,42,20,0.193,25.0,0.37,0.46,OK,False,40.6,Normal,,,,,Shopify's stock is setting up for a big move higher. Here's what the charts say
+2026-12-17,01:50,DIS,,,,,61.1,False,1.6,,14,9,64.3,-0.29,0.22,0.28,62,20,-0.082,35.0,-3.02,3.06,OK,False,35.0,Normal,,,,,Wall Street analyst sounds the alarm on Disney after dismal 'Avengers: Doomsday' reviews roll in
+2026-12-17,01:50,PANW,,,,,60.7,False,0.76,,18,10,55.6,1.48,2.05,1.47,100,20,0.134,15.0,1.18,0.6,OK,False,25.9,Normal,,,,,"Palo Alto Networks, Inc. (PANW) Stock Price, News, Quote & History"
+2026-12-17,01:50,META,,,,,54.2,False,0.86,,12,9,75.0,1.08,1.94,1.78,89,20,0.253,30.0,2.54,0.66,OK,False,22.9,Normal,,,,,"Google Cloud Hits $30.7B, Up 103%: Alphabet vs Meta"
+2026-12-17,01:50,UBER,,,,,22.7,False,1.89,,23,9,39.1,0.62,0.48,0.52,100,20,-0.388,5.0,-3.1,1.39,OK,False,21.8,Normal,,,,,Uber snaps record losing streak as robotaxi pressure drags on the stock
+2026-12-17,01:50,NET,,,,,54.6,False,0.84,,28,13,46.4,0.79,-0.48,-0.8,100,20,0.195,35.0,0.91,0.67,OK,False,18.2,Normal,,,,,Why It’s Time to Load Up on Cloudflare Stock
+2026-12-17,01:50,ARM,,,,,41.7,False,1.31,,22,10,45.5,5.31,2.87,2.75,38,20,0.151,35.0,1.3,0.33,OK,False,15.6,Normal,,,,,Why Arm Holdings Stock Jumped Today
+2026-12-17,01:50,NFLX,,,,,41.5,False,1.32,,15,10,66.7,2.43,2.82,3.24,77,20,0.033,15.0,1.69,0.27,OK,False,14.2,Normal,,,,,Buy Netflix Stock. Its Too Cheap—and Can Gain 80% Over the Next Year.
+2026-12-17,01:50,AVGO,,,,,57.0,False,1.1,,19,6,31.6,1.22,-1.1,-0.63,0,0,0.0,0.0,-0.33,0.0,OK,False,14.2,Normal,,,,,
+2026-12-17,01:50,MRVL,,,,,45.3,False,0.83,,24,12,50.0,-0.03,1.61,1.29,39,20,0.238,30.0,1.85,-0.44,OK,False,13.1,Normal,,,,,MRVL Stock Quote Price and Forecast
+2026-12-17,01:50,DASH,,,,,45.9,False,1.16,,19,13,68.4,-0.29,1.64,0.49,79,20,-0.048,0.0,-0.31,2.47,OK,False,12.7,Normal,,,,,"DoorDash, Inc. Tokenized Stock (Robinhood) Analytics"
+2026-12-17,01:50,PLTR,,,,,51.8,False,0.87,,28,14,50.0,0.76,0.51,0.17,100,20,0.148,20.0,1.09,0.79,OK,False,11.9,Normal,,,,,"Prediction: Here's What a $5,000 Investment in Palantir Stock Could Be Worth in 2031"
+2026-12-17,01:50,DDOG,,,,,50.2,False,0.67,,24,13,54.2,0.04,0.63,0.23,95,20,-0.002,5.0,-0.44,2.76,OK,False,10.0,Normal,,,,,"Datadog, Inc. (DDOG) Stock Price, News, Quote & History"
+2026-12-17,01:50,TSM,,,,,36.3,False,0.78,,16,8,50.0,0.84,1.36,0.87,100,20,0.175,25.0,0.68,0.57,OK,False,9.8,Normal,,,,,Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years
+2026-12-17,01:50,NKE,,,,,41.7,False,0.99,,11,7,63.6,0.44,0.29,-0.46,62,20,-0.146,5.0,-0.49,1.86,OK,True,9.3,Normal,,,,,Nike Stock Earnings Outlook Signals More Downside Ahead
+2026-12-17,01:50,CRWD,,,,,47.6,False,0.64,,20,9,45.0,-0.19,-0.29,-0.4,100,20,0.141,15.0,0.41,0.79,OK,False,9.0,Normal,,,,,CRWD Stock Quote Price and Forecast
+2026-12-17,01:50,PYPL,,,,,35.6,False,1.35,,14,7,50.0,0.15,-0.19,-0.73,48,20,0.006,5.0,0.13,0.06,OK,False,6.8,Normal,,,,,Paypal (PYPL) Stock Moves 1.17%: What You Should Know
+2026-12-17,01:50,TSLA,,,,,45.4,False,0.76,,13,6,46.2,1.21,2.05,0.8,100,20,0.12,35.0,0.91,0.0,OK,False,6.5,Normal,,,,,Tesla Stock Wavers As Elon Musk Endorses Optimus Cleaning Crews For Cybercabs
+2026-12-17,01:50,SBUX,,,,,41.2,False,1.35,,12,7,58.3,-0.14,0.53,-1.35,53,20,-0.058,15.0,-1.39,-0.03,OK,False,5.8,Normal,,,,,Starbucks (SBUX) Stock Sinks As Market Gains: What You Should Know
+2026-12-17,01:50,AMZN,,,,,45.5,False,1.16,,15,9,60.0,0.68,0.61,-0.39,100,20,0.005,20.0,-0.03,0.49,OK,False,5.2,Normal,,,,,Prediction: Amazon Stock Will Be Worth This Much by the End of 2027
+2026-12-17,01:50,AMD,,,,,43.0,False,0.86,,18,8,44.4,-0.8,-1.29,-0.86,100,20,0.011,25.0,0.59,0.3,OK,False,4.1,Normal,,,,,Why Advanced Micro Devices Stock Is Up Today
+2026-12-17,01:50,HOOD,,,,,35.8,False,1.0,,25,13,52.0,1.33,0.62,0.43,100,20,-0.038,5.0,0.15,0.64,OK,False,3.8,Normal,,,,,HOOD Stock Adds 1%: Robinhood Applies For National Banking Trust License
+2026-12-17,01:50,SPOT,,,,,49.8,False,0.71,,20,8,40.0,-1.32,-1.48,-2.06,81,20,-0.072,5.0,-0.86,0.41,OK,False,2.0,Normal,,,,,Spotify Is Up 18% in 3 Months. Wolfe Research Says That’s Enough
+2026-12-17,01:50,NVDA,,,,,29.5,False,0.92,,12,7,58.3,1.38,2.74,2.72,100,20,-0.326,15.0,0.46,0.0,OK,False,1.8,Normal,,,,,History favors Nvidia bulls: The stock's past 50% drops all ended in recovery
+2026-12-17,01:50,COIN,,,,,33.3,False,0.98,,22,14,63.6,3.23,3.82,3.26,100,20,-0.172,5.0,0.14,0.0,DEBIL,False,0.6,Normal,,,,,The Next Phase of Growth for Coinbase Tokenized Stocks on Base Now with Tokens Referencing BlackRock iShares ETFs
