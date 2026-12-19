@@ -1,0 +1,2 @@
+id_alerta,fecha_salida,bot,ticker,fecha_entrada,precio_entrada,precio_salida,retorno_pct,sesiones,motivo
+BOT2_IMPULSO|2026-12-12|SHOP,2026-12-19,Bot 2 (Impulso),SHOP,2026-12-12,161.28,165.71,2.75,5,LÍMITE DE TIEMPO (5 sesiones)

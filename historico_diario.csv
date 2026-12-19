@@ -336,3 +336,28 @@ fecha_dia,hora,ticker,precio,ret_3d_pct,ret_6m_pct,exceso_3d_pct,rsi_14,ratio_vo
 2026-12-18,00:40,GOOGL,279.92,5.0,-19.84,1.89,47.8,0.94,15,10,66.7,1.93,1.35,0,0,0.0,0.0,0.42,-2.68,DEBIL,False,0.0,Normal,,,,,
 2026-12-18,00:40,TSLA,376.03,3.71,-7.16,0.6,49.4,0.72,25,12,48.0,0.68,-0.49,0,0,0.0,0.0,0.42,0.0,OK,False,0.0,Normal,,,,,
 2026-12-18,00:40,AMD,507.18,24.16,-8.06,21.04,56.9,0.9,22,11,50.0,0.56,-0.01,100,20,0.135,25.0,1.25,0.0,OK,False,0.0,Normal,,,,,Why Did AMD Stock Jump?
+2026-12-19,00:34,NKE,31.75,-6.07,-23.42,-11.7,34.6,2.99,27,11,40.7,-0.33,-1.28,100,20,-0.591,80.0,-2.53,1.73,OK,False,89.9,DESCARTADA_IA,DESCARTAR,92.0,ESTRUCTURAL,"Los titulares evidencian daño estructural tras un doble fallo en el Q2, presión en márgenes, congelación de contrataciones y una débil previsión de BPA para el FY27 en medio de una caída de 6 meses del -23.42%. Además, el histórico de 5 años muestra una tasa de rebote de solo el 40.7% (11/27 casos) con retorno medio de -0.33%, incumpliendo la regla mínima del 50%.","Nike posts weaker-than-expected Q2 earnings, reiterates outlook as stock sinks further"
+2026-12-19,00:34,CRM,157.66,-1.86,3.23,-7.5,24.4,1.8,22,8,36.4,-2.2,-1.96,100,20,-0.26,35.0,0.0,0.55,OK,False,63.1,Normal,,,,,CRM Stock Quote Price and Forecast
+2026-12-19,00:34,DIS,129.12,0.31,26.65,-5.33,60.2,1.74,19,12,63.2,1.4,0.79,100,20,-0.129,35.0,-1.63,2.82,OK,False,58.8,Normal,,,,,Disney Stock: What Happens Before Summer?
+2026-12-19,00:34,SBUX,104.88,1.92,5.0,-3.71,48.8,2.05,19,10,52.6,1.05,-0.15,88,20,0.029,5.0,-0.43,1.13,OK,False,37.4,Normal,,,,,Is Starbucks Stock Overvalued?
+2026-12-19,00:34,MCD,282.6,-0.04,5.5,-5.68,57.9,1.85,16,7,43.8,0.15,-0.18,58,20,0.092,0.0,1.18,0.53,OK,False,35.1,Normal,,,,,"Warren Buffett was worth billions, but let the stock market pick his McDonald’s breakfast every morning"
+2026-12-19,00:34,LULU,90.66,0.22,-16.76,-5.42,36.2,1.29,29,13,44.8,-2.05,-2.48,70,20,-0.194,25.0,1.12,-0.56,OK,False,34.7,Normal,,,,,Can Lululemon Athletica Stock Jump 50%?
+2026-12-19,00:34,UNH,347.28,2.82,-14.07,-2.82,42.8,1.11,22,12,54.5,-0.61,-1.06,100,20,-0.045,25.0,-0.09,1.46,OK,False,29.5,Normal,,,,,Did UnitedHealth Group Incorporated Insiders Breach their Fiduciary Duties to Shareholders?
+2026-12-19,00:34,AAPL,337.76,3.08,14.95,-2.56,45.4,3.29,12,8,66.7,2.97,0.94,100,20,-0.062,30.0,-0.27,0.47,OK,False,27.2,Normal,,,,,"If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth"
+2026-12-19,00:34,ADBE,205.09,3.52,3.88,-2.12,37.6,1.88,28,16,57.1,1.03,-0.5,100,20,-0.007,10.0,0.28,0.36,SIN_DATOS,False,26.1,Normal,,,,,Adobe Stock: Executive Chair Just Sold 41% of His Shares
+2026-12-19,00:34,COST,1041.02,2.89,12.1,-2.75,47.4,2.06,7,5,71.4,1.66,1.69,100,20,0.075,15.0,-0.05,0.52,OK,False,25.8,Normal,,,,,What Could Stall Costco Stock's Run?
+2026-12-19,00:34,UBER,59.83,3.85,-14.12,-1.78,35.2,1.23,20,14,70.0,4.43,3.82,100,20,-0.05,25.0,0.7,0.71,OK,False,24.7,Normal,,,,,UBER Stock Quote Price and Forecast
+2026-12-19,00:34,BA,156.34,4.11,-27.86,-1.53,39.9,1.75,24,12,50.0,1.58,1.23,80,20,-0.001,20.0,0.88,0.46,OK,False,21.7,Normal,,,,,How Much More Could You Lose In Boeing Stock?
+2026-12-19,00:34,V,428.21,2.67,30.84,-2.96,54.4,2.05,5,3,60.0,2.18,0.52,49,20,0.079,0.0,0.84,-1.16,OK,False,21.1,Normal,,,,,Visa Powers Higher After Earnings Beat; Stock Primed For Agentic Payments
+2026-12-19,00:34,NFLX,61.53,5.05,-15.5,-0.58,52.4,2.15,25,15,60.0,2.55,2.3,100,20,-0.096,20.0,0.31,0.49,OK,False,19.5,Normal,,,,,Buy Netflix Stock. Its Too Cheap—and Can Gain 80% Over the Next Year.
+2026-12-19,00:34,PYPL,55.37,4.37,33.43,-1.26,46.4,2.19,25,9,36.0,-1.76,-1.26,69,20,0.046,0.0,1.55,0.18,OK,False,16.5,Normal,,,,,PayPal (PYPL) Stock Trades At A Discount To Its Earnings Value
+2026-12-19,00:34,AMZN,264.38,5.39,12.93,-0.25,57.1,2.06,17,10,58.8,3.63,1.72,100,20,0.141,15.0,1.41,0.37,DEBIL,False,14.6,Normal,,,,,"Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History"
+2026-12-19,00:34,MSFT,452.15,7.07,21.38,1.44,43.2,2.18,10,7,70.0,0.74,-0.61,100,20,0.26,15.0,2.97,0.3,OK,False,14.3,Normal,,,,,Microsoft Stock Named Top Large-Cap Pick For 2027
+2026-12-19,00:34,CRWD,255.14,10.09,49.88,4.46,57.2,1.86,18,11,61.1,2.61,2.19,100,20,0.284,10.0,1.16,0.53,OK,False,13.9,Normal,,,,,"Bulls Keep Running; CrowdStrike, Tesla Lead 17 Stocks In Buy Zones"
+2026-12-19,00:34,JPM,304.23,4.76,-8.08,-0.88,40.8,1.71,6,1,16.7,-2.31,-1.58,100,20,0.0,15.0,1.18,0.0,DEBIL,False,13.6,Normal,,,,,A Covered Call Is One Way To Boost JPMorgan Stock's Dividend
+2026-12-19,00:34,GOOGL,282.49,7.59,-18.27,1.95,49.5,1.51,15,10,66.7,1.93,1.35,63,20,-0.079,25.0,-0.3,0.41,DEBIL,False,12.7,Normal,,,,,McKesson Corp (MCK: NYSE) Stock Price & News - Google Finance
+2026-12-19,00:34,TGT,166.83,5.18,26.24,-0.46,51.2,2.03,16,9,56.2,2.27,-0.01,100,20,0.017,40.0,0.4,0.0,OK,False,11.7,Normal,,,,,Should You Buy Cheap Target Stock At This Price?
+2026-12-19,00:34,TSLA,393.33,7.41,3.07,1.78,55.3,1.58,25,12,48.0,0.68,-0.49,100,20,0.012,20.0,0.44,0.28,OK,False,8.6,Normal,,,,,Tesla Cybercab Crash Is a Trillion-Dollar Issue
+2026-12-19,00:34,META,712.46,8.32,26.92,2.68,65.0,1.25,20,11,55.0,0.19,-0.06,100,20,0.048,5.0,0.38,0.51,OK,False,7.6,Normal,,,,,"Meta Platforms, Inc. (META) Stock Price, News, Quote & History"
+2026-12-19,00:34,NVDA,141.22,18.45,-29.21,12.82,46.1,1.14,19,13,68.4,3.44,3.1,0,0,0.0,0.0,1.54,-2.36,OK,False,1.4,Normal,,,,,
+2026-12-19,00:34,AMD,512.84,23.34,-1.35,17.7,57.6,1.02,22,11,50.0,0.56,-0.01,100,20,0.028,20.0,0.66,0.0,OK,False,0.2,Normal,,,,,"Wells Fargo Sees AMD Stock at $650, Names It a Top 2027 Pick"
