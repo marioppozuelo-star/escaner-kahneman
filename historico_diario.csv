@@ -361,3 +361,28 @@ fecha_dia,hora,ticker,precio,ret_3d_pct,ret_6m_pct,exceso_3d_pct,rsi_14,ratio_vo
 2026-12-19,00:34,META,712.46,8.32,26.92,2.68,65.0,1.25,20,11,55.0,0.19,-0.06,100,20,0.048,5.0,0.38,0.51,OK,False,7.6,Normal,,,,,"Meta Platforms, Inc. (META) Stock Price, News, Quote & History"
 2026-12-19,00:34,NVDA,141.22,18.45,-29.21,12.82,46.1,1.14,19,13,68.4,3.44,3.1,0,0,0.0,0.0,1.54,-2.36,OK,False,1.4,Normal,,,,,
 2026-12-19,00:34,AMD,512.84,23.34,-1.35,17.7,57.6,1.02,22,11,50.0,0.56,-0.01,100,20,0.028,20.0,0.66,0.0,OK,False,0.2,Normal,,,,,"Wells Fargo Sees AMD Stock at $650, Names It a Top 2027 Pick"
+2026-12-22,02:42,NKE,32.39,-3.57,-20.83,-8.99,38.4,1.4,27,11,40.7,-0.49,-1.3,100,20,-0.224,40.0,-0.12,1.52,SIN_DATOS,False,60.4,Normal,,,,,Nike Stock Could Lose Its Dow Spot. These Companies Could Replace It.
+2026-12-22,02:42,CRM,155.35,-0.63,2.16,-6.04,23.4,0.89,22,8,36.4,-2.46,-2.28,82,20,-0.184,20.0,0.37,-0.76,OK,False,42.2,Normal,,,,,Arista Networks vs. Salesforce: Which Tech Stock Is Enjoying the Better Revenue Trend?
+2026-12-22,02:42,TGT,159.19,-1.96,14.41,-7.38,42.1,1.05,16,9,56.2,2.27,-0.01,100,20,-0.26,50.0,-0.87,0.0,OK,False,41.2,Normal,,,,,Why Is Target Stock Falling Monday?
+2026-12-22,02:42,LULU,89.94,-0.62,-20.47,-6.04,35.3,1.13,30,14,46.7,-1.36,-2.06,42,20,-0.32,35.0,0.22,-1.88,OK,False,39.2,Normal,,,,,Lululemon Stock Just Had Its Lowest Weekly Close Since 2018. Time to Buy the Dip?
+2026-12-22,02:42,ADBE,202.61,0.66,3.07,-4.76,36.0,0.73,28,16,57.1,1.03,-0.5,100,20,-0.075,25.0,-0.03,0.34,SIN_DATOS,False,30.0,Normal,,,,,Adobe Inc. stock underperforms Monday when compared to competitors
+2026-12-22,02:42,COST,1030.56,1.68,10.58,-3.74,44.3,0.71,7,5,71.4,1.66,1.69,100,20,0.021,10.0,-0.44,0.5,OK,False,21.8,Normal,,,,,Costco Or Coca-Cola Stock? 47x Vs 27x Profit
+2026-12-22,02:42,MCD,281.54,0.91,4.25,-4.51,56.2,1.02,16,7,43.8,0.15,-0.18,38,20,0.091,0.0,1.08,-0.57,OK,False,17.1,Normal,,,,,This Dividend King Giant Struggled in 2026: Now It Looks Poised to Outperform in 2027
+2026-12-22,02:42,SBUX,103.44,2.81,1.08,-2.6,45.5,0.78,19,10,52.6,1.05,-0.15,54,20,0.0,0.0,-0.69,-0.2,OK,False,13.2,Normal,,,,,MCD vs. SBUX: Which Restaurant Stock is Better Positioned?
+2026-12-22,02:42,UBER,60.42,3.64,-18.19,-1.78,38.2,0.95,21,14,66.7,4.01,3.33,85,20,-0.055,20.0,0.63,-0.01,OK,False,13.1,Normal,,,,,Can Uber Stock Shake Robotaxi Fears? Why Analyst Says Risk 'Overstated.'
+2026-12-22,02:42,PYPL,55.42,3.26,31.1,-2.16,46.6,0.72,25,8,32.0,-2.49,-2.07,33,20,-0.048,5.0,-0.64,-1.34,OK,False,12.5,Normal,,,,,"Down On PayPal? Sell, Then Rebuy In A Month"
+2026-12-22,02:42,UNH,348.73,2.91,-12.98,-2.51,43.9,0.8,22,12,54.5,-0.61,-1.06,50,20,-0.051,10.0,-0.15,-0.21,OK,False,12.3,Normal,,,,,Social Security Cuts Could Lift UnitedHealth Stock And Other Senior Care Plays
+2026-12-22,02:42,DIS,130.73,3.56,31.28,-1.86,63.3,0.83,20,13,65.0,1.5,0.8,35,20,0.024,5.0,-0.32,-1.2,OK,False,8.6,Normal,,,,,Buy Disney (DIS) Stock for Higher Highs?
+2026-12-22,02:42,V,432.7,3.28,30.72,-2.14,57.6,0.68,5,2,40.0,1.31,0.07,37,20,0.047,0.0,0.3,-1.59,OK,False,8.0,Normal,,,,,"If Visa Stock Looks Expensive, You Need To Read This"
+2026-12-22,02:42,NVDA,141.44,14.73,-28.73,9.31,46.3,0.71,22,16,72.7,4.38,3.67,100,20,-0.039,20.0,1.17,0.48,OK,False,5.8,Normal,,,,,Prediction: Nvidia Stock Will Be Here 1 Year From Now
+2026-12-22,02:42,JPM,305.93,4.77,-7.38,-0.65,42.6,1.03,6,1,16.7,-2.31,-1.58,100,20,-0.049,20.0,0.74,0.0,DEBIL,False,5.8,Normal,,,,,JPM Stock Quote Price and Forecast
+2026-12-22,02:42,MSFT,458.76,8.64,26.01,3.22,46.1,0.94,10,7,70.0,0.74,-0.61,100,20,-0.09,30.0,0.63,0.29,OK,False,5.2,Normal,,,,,Will Microsoft Stock Recover? Its Bounces Say Wait
+2026-12-22,02:42,CRWD,256.12,8.93,52.22,3.51,57.6,0.69,18,11,61.1,2.61,2.19,100,20,0.152,5.0,0.27,0.5,OK,False,5.0,Normal,,,,,"CrowdStrike Holdings (CRWD) Joins Perplexity Computer, Is The Stock Fully Valued?"
+2026-12-22,02:42,AAPL,342.01,4.73,16.88,-0.69,49.4,0.78,12,8,66.7,2.97,0.94,98,20,-0.005,10.0,0.29,0.17,OK,False,4.4,Normal,,,,,Apple CEO John Ternus Just Made an $8.5 Billion Deal With Micron. Is Apple Stock a Buy in December?
+2026-12-22,02:42,AMZN,269.62,7.72,15.09,2.31,60.7,0.91,17,10,58.8,3.63,1.72,100,20,0.039,20.0,0.44,0.35,DEBIL,False,3.5,Normal,,,,,"Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History"
+2026-12-22,02:42,BA,161.18,7.08,-26.82,1.66,47.1,1.06,25,13,52.0,1.89,1.47,47,20,0.221,5.0,1.66,-1.06,OK,False,0.6,Normal,,,,,Boeing Stock Looks Poised for a Rebound. What the Charts Say.
+2026-12-22,02:42,AMD,504.94,11.11,-2.85,5.69,56.2,0.61,23,12,52.2,0.81,0.11,100,20,-0.022,25.0,0.4,0.0,OK,False,0.6,Normal,,,,,What Is Going on With AMD Stock on Monday?
+2026-12-22,02:42,NFLX,63.07,5.82,-12.21,0.4,57.2,1.05,25,15,60.0,2.55,2.3,67,20,0.003,15.0,1.17,-1.17,OK,False,0.5,Normal,,,,,History Says What Netflix Stock Usually Does After Its January Earnings Report. The Next One Is Jan. 21.
+2026-12-22,02:42,GOOGL,290.16,9.08,-15.85,3.67,54.2,0.98,15,10,66.7,1.93,1.35,45,20,0.047,10.0,0.87,-0.33,DEBIL,False,0.0,Normal,,,,,Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?
+2026-12-22,02:42,META,722.49,6.58,29.76,1.16,66.7,0.89,20,11,55.0,0.19,-0.06,57,20,0.165,10.0,1.3,-2.4,OK,False,0.0,Normal,,,,,"Wall St closes higher for fourth straight day as Alphabet, Meta climb"
+2026-12-22,02:42,TSLA,391.54,7.7,4.26,2.28,54.6,0.72,25,12,48.0,0.68,-0.49,0,0,0.0,0.0,0.38,-3.47,OK,False,0.0,Normal,,,,,
