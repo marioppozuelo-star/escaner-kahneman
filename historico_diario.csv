@@ -386,3 +386,28 @@ fecha_dia,hora,ticker,precio,ret_3d_pct,ret_6m_pct,exceso_3d_pct,rsi_14,ratio_vo
 2026-12-22,02:42,GOOGL,290.16,9.08,-15.85,3.67,54.2,0.98,15,10,66.7,1.93,1.35,45,20,0.047,10.0,0.87,-0.33,DEBIL,False,0.0,Normal,,,,,Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?
 2026-12-22,02:42,META,722.49,6.58,29.76,1.16,66.7,0.89,20,11,55.0,0.19,-0.06,57,20,0.165,10.0,1.3,-2.4,OK,False,0.0,Normal,,,,,"Wall St closes higher for fourth straight day as Alphabet, Meta climb"
 2026-12-22,02:42,TSLA,391.54,7.7,4.26,2.28,54.6,0.72,25,12,48.0,0.68,-0.49,0,0,0.0,0.0,0.38,-3.47,OK,False,0.0,Normal,,,,,
+2026-12-23,01:26,NKE,,,,,38.4,0.97,27,11,40.7,-0.49,-1.3,100,20,-0.441,55.0,-1.29,1.37,SIN_DATOS,False,36.1,Normal,,,,,Kevin Durant's attorney rips Nike for 'improperly terminating a legend'
+2026-12-23,01:26,CRM,,,,,23.4,0.83,22,8,36.4,-2.2,-1.96,100,20,-0.066,15.0,0.94,0.59,OK,False,22.5,Normal,,,,,Is Salesforce (CRM) Reasonable After Its 41% Slide And AI Push?
+2026-12-23,01:26,LULU,,,,,35.3,0.86,29,13,44.8,-2.05,-2.48,97,20,-0.137,20.0,1.45,0.82,OK,False,18.9,Normal,,,,,Lululemon Stock Has Crashed More Than 50% in 2026. Is It a Buy?
+2026-12-23,01:26,NVDA,,,,,46.3,0.65,20,14,70.0,3.36,3.02,100,20,-0.364,45.0,-0.6,0.47,OK,False,16.8,Normal,,,,,META_TITLE_QUOTE
+2026-12-23,01:26,UNH,,,,,43.9,0.69,22,12,54.5,-0.61,-1.06,97,20,-0.063,20.0,-0.27,1.28,OK,False,16.6,Normal,,,,,Why Is Everyone Ignoring UnitedHealth Stock’s High Cash Yield?
+2026-12-23,01:26,UBER,,,,,38.2,0.75,21,14,66.7,3.72,3.26,100,20,-0.018,15.0,0.88,0.7,OK,False,12.5,Normal,,,,,The Next Stop for Uber Stock Could Surprise Wall Street
+2026-12-23,01:26,ADBE,,,,,36.0,0.64,28,16,57.1,1.03,-0.5,100,20,0.105,20.0,0.79,0.33,SIN_DATOS,False,10.1,Normal,,,,,Endometriosis Markers Rose After Dynamic Ultrasound at Fertility Center
+2026-12-23,01:26,COST,,,,,44.3,0.7,7,5,71.4,1.66,1.69,100,20,-0.029,15.0,-0.8,0.48,OK,False,10.1,Normal,,,,,"USDA Announces State Organic Certification Cost Share Application Deadline, Proposes Mandatory Dairy Manufacturing Cost Survey"
+2026-12-23,01:26,SBUX,,,,,45.5,0.73,19,10,52.6,1.05,-0.15,80,20,0.04,0.0,-0.27,0.79,OK,False,9.2,Normal,,,,,Starbucks is once again betting on its social media buzz to draw consumers in
+2026-12-23,01:26,CRWD,,,,,57.6,0.49,19,12,63.2,4.49,3.66,100,20,-0.013,15.0,-0.78,0.49,OK,False,9.1,Normal,,,,,CRWD Stock Quote Price and Forecast
+2026-12-23,01:26,TGT,,,,,42.1,0.64,16,9,56.2,2.27,-0.01,100,20,-0.173,45.0,-0.42,0.0,OK,False,8.6,Normal,,,,,Target Stock Just Fell 4.6% With No News. Is the Big Run Over?
+2026-12-23,01:26,AMD,,,,,56.2,0.82,22,11,50.0,0.56,-0.01,100,20,-0.214,45.0,-0.52,0.0,OK,False,8.0,Normal,,,,,Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027
+2026-12-23,01:26,V,,,,,57.6,0.62,5,2,40.0,1.31,0.07,53,20,-0.046,5.0,-1.17,-0.75,OK,False,7.0,Normal,,,,,"Abcourt Mines Inc. (ABI.V) Stock Price, News, Quote & History"
+2026-12-23,01:26,AAPL,,,,,49.4,0.69,12,8,66.7,2.97,0.94,100,20,-0.033,20.0,0.0,0.46,OK,False,5.4,Normal,,,,,"Apple Is on Track to Be the Best ""Magnificent Seven"" Stock of 2026. History Says What the Year's Leader Usually Does Next."
+2026-12-23,01:26,TSLA,,,,,54.6,0.5,26,13,50.0,1.01,-0.29,100,20,-0.062,10.0,0.15,0.38,OK,False,5.3,Normal,,,,,Prediction: These Will Be SpaceX's and Tesla's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)
+2026-12-23,01:26,MSFT,,,,,46.1,0.62,10,7,70.0,0.74,-0.61,100,20,-0.095,25.0,0.58,0.28,OK,False,5.2,Normal,,,,,Microsoft Stock Price Prediction: Could MSFT Reach $700 by 2028?
+2026-12-23,01:26,JPM,,,,,42.6,1.24,6,1,16.7,-2.31,-1.58,100,20,0.195,5.0,2.48,0.0,DEBIL,False,4.2,Normal,,,,,JPMorgan Chase (JPM) Stock Still Looks Reasonable Despite Its 119% Run
+2026-12-23,01:26,AMZN,,,,,60.7,0.91,17,10,58.8,3.55,1.69,100,20,0.163,10.0,1.46,0.34,DEBIL,False,3.4,Normal,,,,,Amazon Is 1 of the Best Large-Cap Growth Stocks to Buy in December and Hold for 20 Years
+2026-12-23,01:26,META,,,,,66.7,0.78,20,11,55.0,0.19,-0.06,93,20,0.109,5.0,0.75,0.16,OK,False,1.6,Normal,,,,,Meta Stock Rides Winning Streak. Why Analyst Says Rising Muse Costs Could Be Good Thing.
+2026-12-23,01:26,GOOGL,,,,,54.2,0.59,15,10,66.7,1.93,1.35,54,20,0.204,5.0,2.29,0.05,DEBIL,False,0.5,Normal,,,,,What's Going On With Alphabet Stock Today?
+2026-12-23,01:26,PYPL,,,,,46.6,0.55,25,8,32.0,-2.49,-2.07,60,20,0.094,0.0,2.51,-0.12,OK,False,0.0,Normal,,,,,PayPal vs. SoFi Technologies: Which Financial Services Provider Enjoys the Superior Revenue Trend?
+2026-12-23,01:26,DIS,,,,,63.3,0.56,20,13,65.0,1.52,0.85,40,20,0.226,0.0,1.23,-0.85,OK,False,0.0,Normal,,,,,Disney Stock Price Brightens. This Trade Offers A Way Toward Discounted Shares.
+2026-12-23,01:26,NFLX,,,,,57.2,0.76,25,15,60.0,2.58,2.36,74,20,0.052,10.0,1.52,-0.74,OK,False,0.0,Normal,,,,,"Netflix stock looks cheap, but there’s a catch"
+2026-12-23,01:26,MCD,,,,,56.2,0.97,16,7,43.8,0.15,-0.18,46,20,0.077,0.0,0.88,-0.1,OK,False,0.0,Normal,,,,,MCD Jan 2027 275.000 put (MCD270108P00275000) interactive stock chart
+2026-12-23,01:26,BA,,,,,47.1,0.77,25,12,48.0,1.33,0.85,56,20,0.086,10.0,1.0,-0.58,OK,False,0.0,Normal,,,,,Boeing Stock Looks Poised for a Rebound. What the Charts Say.

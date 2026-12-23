@@ -374,3 +374,28 @@ fecha_dia,hora,ticker,precio,ret_1d_pct,ret_2d_pct,exceso_2d_pct,rsi_14,sobre_sm
 2026-12-22,02:43,UBER,60.42,0.99,2.53,0.48,38.2,False,0.95,-31.0,23,9,39.1,0.62,0.48,0.52,56,20,-0.055,15.0,0.45,-0.6,OK,False,4.2,Normal,,,,,Can Uber Stock Shake Robotaxi Fears? Why Analyst Says Risk 'Overstated.'
 2026-12-22,02:43,PYPL,55.42,0.09,2.18,0.13,46.6,False,0.72,-10.6,14,7,50.0,0.15,-0.19,-0.73,41,20,0.025,5.0,0.49,-0.28,OK,False,3.2,Normal,,,,,"Down On PayPal? Sell, Then Rebuy In A Month"
 2026-12-22,02:43,SBUX,103.44,-1.37,0.64,-1.41,45.5,False,0.78,-6.0,12,7,58.3,-0.14,0.53,-1.35,39,20,0.0,0.0,-0.59,-0.73,OK,False,0.0,Normal,,,,,MCD vs. SBUX: Which Restaurant Stock is Better Positioned?
+2026-12-23,01:27,AMZN,,,,,60.7,False,0.91,,15,9,60.0,0.68,0.61,-0.39,99,20,0.163,30.0,1.22,0.42,OK,False,25.9,Normal,,,,,Amazon Is 1 of the Best Large-Cap Growth Stocks to Buy in December and Hold for 20 Years
+2026-12-23,01:27,DIS,,,,,63.3,False,0.56,,14,9,64.3,-0.29,0.22,0.28,44,20,0.226,30.0,1.17,-0.4,OK,False,25.1,Normal,,,,,Disney Stock Price Brightens. This Trade Offers A Way Toward Discounted Shares.
+2026-12-23,01:27,META,,,,,66.7,False,0.78,,13,10,76.9,0.9,2.08,1.66,98,20,0.109,20.0,0.48,1.1,OK,False,25.0,Normal,,,,,Meta Stock Rides Winning Streak. Why Analyst Says Rising Muse Costs Could Be Good Thing.
+2026-12-23,01:27,PANW,,,,,70.9,False,0.67,,18,10,55.6,1.48,2.05,1.47,98,20,0.168,25.0,1.01,0.34,OK,False,24.8,Normal,,,,,PANW Stock Quote Price and Forecast
+2026-12-23,01:27,SHOP,,,,,66.9,False,1.44,,26,15,57.7,1.6,0.25,-0.14,33,20,0.055,25.0,-0.39,-0.53,OK,False,23.7,Normal,,,,,Shopify Stock Is Back Near Its Record High. Here's What I Think of It Now.
+2026-12-23,01:27,PLTR,,,,,68.8,False,0.87,,28,14,50.0,0.76,0.51,0.17,100,20,-0.119,5.0,-1.39,0.63,OK,False,18.1,Normal,,,,,"Palantir Technologies Inc (PLTR) Stock Price, Quote, News & History"
+2026-12-23,01:27,ARM,,,,,58.5,False,0.9,,22,10,45.5,5.31,2.87,2.75,41,20,-0.126,20.0,-0.33,0.48,OK,False,17.4,Normal,,,,,Why Is ARM Stock Falling on Tuesday?
+2026-12-23,01:27,NET,,,,,65.1,False,0.47,,28,13,46.4,0.79,-0.48,-0.8,54,20,0.048,25.0,0.16,-0.54,OK,False,16.8,Normal,,,,,Cloudflare Stock Has Doubled in 2026 and Is $2 From $400. Time to Take Profits?
+2026-12-23,01:27,AVGO,,,,,69.5,False,0.67,,20,7,35.0,1.3,-0.47,-0.2,100,20,-0.087,20.0,-0.78,0.26,OK,False,16.3,Normal,,,,,Broadcom Stock Falls About 4% After 331-0 House Vote on China Chip Curbs: What's Going On?
+2026-12-23,01:27,NFLX,,,,,57.2,False,0.76,,15,10,66.7,2.43,2.82,3.24,0,0,0.0,0.0,0.8,-2.6,OK,False,16.2,Normal,,,,,
+2026-12-23,01:27,DDOG,,,,,57.6,False,0.58,,24,13,54.2,0.04,0.63,0.23,48,20,-0.071,0.0,-1.52,0.25,OK,False,15.3,Normal,,,,,Here's Why Datadog (DDOG) Fell More Than Broader Market
+2026-12-23,01:27,CRWD,,,,,57.6,False,0.49,,20,9,45.0,-0.19,-0.29,-0.4,0,0,0.0,0.0,-0.61,-5.38,OK,False,14.0,Normal,,,,,
+2026-12-23,01:27,MRVL,,,,,57.6,False,0.9,,24,12,50.0,-0.03,1.61,1.29,44,20,-0.258,20.0,-1.04,-0.11,OK,False,14.0,Normal,,,,,Marvell (MRVL) Stock May Trade At A Premium As Export Curbs Return
+2026-12-23,01:27,AMD,,,,,56.2,False,0.82,,18,8,44.4,-0.8,-1.29,-0.86,100,20,-0.214,25.0,-0.63,0.26,OK,False,11.8,Normal,,,,,Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027
+2026-12-23,01:27,PYPL,,,,,46.6,False,0.55,,14,7,50.0,0.15,-0.19,-0.73,42,20,0.094,15.0,2.07,-0.22,OK,False,10.3,Normal,,,,,PayPal vs. SoFi Technologies: Which Financial Services Provider Enjoys the Superior Revenue Trend?
+2026-12-23,01:27,HOOD,,,,,52.8,False,0.68,,25,13,52.0,1.33,0.62,0.43,73,20,0.075,10.0,1.34,-0.31,OK,False,9.2,Normal,,,,,HOOD 261224 61.00P (HOOD261224P61000) Stock Options Chain | Quotes & News
+2026-12-23,01:27,NKE,,,,,38.4,False,0.97,,11,7,63.6,0.44,0.29,-0.46,100,20,-0.441,0.0,-1.37,1.75,DEBIL,False,8.8,Normal,,,,,Kevin Durant's attorney rips Nike for 'improperly terminating a legend'
+2026-12-23,01:27,TSLA,,,,,54.6,False,0.5,,13,6,46.2,1.21,2.05,0.8,100,20,-0.062,5.0,0.1,0.26,OK,False,8.2,Normal,,,,,Prediction: These Will Be SpaceX's and Tesla's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)
+2026-12-23,01:27,DASH,,,,,53.4,False,0.58,,19,13,68.4,-0.29,1.64,0.49,49,20,0.038,10.0,0.81,0.09,OK,False,8.1,Normal,,,,,"DoorDash (DASH) Shares Climbed, But What Is Behind The Latest Attention?"
+2026-12-23,01:27,COIN,,,,,41.4,False,0.67,,22,14,63.6,3.23,3.82,3.26,100,20,0.068,30.0,1.27,0.0,DEBIL,False,6.7,Normal,,,,,Meet the new Coinbase One
+2026-12-23,01:27,UBER,,,,,38.2,False,0.75,,22,9,40.9,1.28,0.91,0.84,79,20,-0.018,15.0,0.71,0.3,OK,False,4.3,Normal,,,,,The Next Stop for Uber Stock Could Surprise Wall Street
+2026-12-23,01:27,SPOT,,,,,50.4,False,0.71,,20,8,40.0,-1.32,-1.48,-2.06,100,20,-0.079,5.0,-0.62,0.85,OK,False,4.2,Normal,,,,,"$10,000 in Apple Stock vs. $10,000 in Spotify: Which Could Be Worth More by 2030?"
+2026-12-23,01:27,SBUX,,,,,45.5,False,0.73,,12,7,58.3,-0.14,0.53,-1.35,64,20,0.04,5.0,-0.16,0.63,OK,False,4.1,Normal,,,,,Starbucks is once again betting on its social media buzz to draw consumers in
+2026-12-23,01:27,NVDA,,,,,46.3,False,0.65,,12,7,58.3,1.38,2.74,2.72,100,20,-0.41,5.0,-0.58,0.0,OK,False,0.0,Normal,,,,,META_TITLE_QUOTE
+2026-12-23,01:27,TSM,,,,,50.6,False,0.68,,16,8,50.0,0.84,1.36,0.87,65,20,-0.092,15.0,-1.08,-0.52,OK,False,0.0,Normal,,,,,TSMC’s Stock Market Dominance is Getting Hard to Ignore
