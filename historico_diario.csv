@@ -436,3 +436,28 @@ fecha_dia,hora,ticker,precio,ret_3d_pct,ret_6m_pct,exceso_3d_pct,rsi_14,ratio_vo
 2026-12-24,01:31,GOOGL,,,,,54.1,0.49,15,10,66.7,1.93,1.35,53,20,-0.006,25.0,0.17,0.01,DEBIL,False,0.2,Normal,,,,,How to Play Google Stock at New 52-Week Lows
 2026-12-24,01:31,NFLX,,,,,57.6,0.83,25,15,60.0,2.83,2.53,0,0,0.0,0.0,0.94,-4.41,OK,False,0.0,Normal,,,,,
 2026-12-24,01:31,BA,,,,,46.9,0.58,24,12,50.0,1.58,1.23,59,20,0.282,0.0,1.64,-0.42,OK,False,0.0,Normal,,,,,Boeing (BA) Stock Looks Undervalued After A 39% Three Year Fall
+2026-12-25,01:23,NKE,,,,,42.1,0.33,27,11,40.7,-0.49,-1.3,100,20,-0.284,40.0,-0.28,1.17,SIN_DATOS,False,22.4,Normal,,,,,Is Nike Stock Still Worth Holding?
+2026-12-25,01:23,CRM,,,,,22.6,0.39,22,8,36.4,-2.46,-2.28,100,20,0.024,10.0,1.29,0.54,OK,False,20.4,Normal,,,,,Is Salesforce Stock Still Worth Holding?
+2026-12-25,01:23,DIS,,,,,70.3,0.26,20,13,65.0,1.55,0.78,91,20,0.226,0.0,0.94,1.72,OK,False,17.2,Normal,,,,,Disney Stock Hits Its Highest Since 2022 as 3 Firms Raise Their Targets
+2026-12-25,01:23,ADBE,,,,,39.1,0.38,28,16,57.1,0.59,-0.73,100,20,-0.146,20.0,-0.42,0.31,SIN_DATOS,False,13.3,Normal,,,,,Is Adobe Stock Still Worth Holding?
+2026-12-25,01:23,COST,,,,,49.7,0.32,7,5,71.4,1.66,1.69,100,20,-0.073,15.0,-1.09,0.45,OK,False,11.8,Normal,,,,,The cost of medication shortages: why safety stock is an investment in healthcare sustainability
+2026-12-25,01:23,UNH,,,,,43.0,0.33,22,12,54.5,-0.61,-1.06,93,20,-0.006,25.0,0.39,0.97,OK,False,11.3,Normal,,,,,UnitedHealth Group (UNH) Outperforms Broader Market: What You Need to Know
+2026-12-25,01:23,UBER,,,,,42.3,0.29,21,14,66.7,4.01,3.33,100,20,-0.079,10.0,0.3,0.64,OK,False,10.4,Normal,,,,,Is Uber Stock Worth More Than Its Rivals?
+2026-12-25,01:23,LULU,,,,,46.3,0.33,32,15,46.9,-1.79,-2.4,100,20,-0.043,20.0,1.7,0.87,OK,False,9.8,Normal,,,,,Lululemon Is Exiting Footwear. These 2 Shoe Stocks Could Pick Up the Slack.
+2026-12-25,01:23,MCD,,,,,60.2,0.31,16,7,43.8,0.15,-0.18,63,20,0.073,5.0,0.8,0.85,OK,False,8.5,Normal,,,,,McDonald's (MCD) Up 0.8%: GF Value $325.04 vs $287.03
+2026-12-25,01:23,PYPL,,,,,51.2,0.36,25,8,32.0,-2.44,-2.1,80,20,0.017,5.0,0.56,0.74,OK,False,7.4,Normal,,,,,CME vs. PayPal: Which Stock Is a Better Buy for 2027?
+2026-12-25,01:23,V,,,,,62.8,0.31,5,2,40.0,1.31,0.07,83,20,0.156,0.0,2.12,0.57,OK,False,5.7,Normal,,,,,V Stock Quote Price and Forecast
+2026-12-25,01:23,META,,,,,67.6,0.36,20,11,55.0,0.19,-0.06,100,20,0.228,15.0,1.66,0.55,OK,False,5.5,Normal,,,,,Meta Stock Is Having Its Best December Since 2013
+2026-12-25,01:23,TGT,,,,,43.8,0.55,16,9,56.2,2.27,-0.01,100,20,-0.12,30.0,-0.22,0.0,OK,False,5.0,Normal,,,,,4 Reasons Nvidia’s Biggest Fan on Wall Street Cut His Stock Target
+2026-12-25,01:23,AAPL,,,,,49.9,0.29,12,8,66.7,2.97,0.94,100,20,-0.021,15.0,0.11,0.43,OK,False,4.8,Normal,,,,,What's Going On With Apple Stock Thursday?
+2026-12-25,01:23,CRWD,,,,,57.7,0.29,19,12,63.2,2.55,2.34,100,20,0.135,5.0,0.19,0.45,OK,False,4.5,Normal,,,,,CRWD Stock Quote Price and Forecast
+2026-12-25,01:23,NVDA,,,,,46.7,0.42,22,16,72.7,3.75,3.21,100,20,0.167,15.0,1.85,0.43,OK,False,4.3,Normal,,,,,4 Reasons Nvidia’s Biggest Fan on Wall Street Cut His Stock Target
+2026-12-25,01:23,SBUX,,,,,50.6,0.28,19,10,52.6,1.05,-0.15,73,20,0.217,5.0,1.57,0.41,OK,False,4.1,Normal,,,,,Starbucks Corp. stock outperforms competitors on strong trading day
+2026-12-25,01:23,NFLX,,,,,62.0,0.45,25,15,60.0,2.83,2.53,95,20,0.049,25.0,1.31,0.41,OK,False,4.1,Normal,,,,,Is Netflix Stock Cheap Right Now?
+2026-12-25,01:23,TSLA,,,,,55.5,0.4,26,13,50.0,0.21,-0.9,100,20,0.046,15.0,0.53,0.35,OK,False,3.5,Normal,,,,,Prediction: Tesla Stock Finishes 2027 Near This Level
+2026-12-25,01:23,AMZN,,,,,63.0,0.33,17,10,58.8,3.91,1.92,100,20,0.134,5.0,1.1,0.32,DEBIL,False,3.2,Normal,,,,,"Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History"
+2026-12-25,01:23,MSFT,,,,,46.8,0.26,10,7,70.0,0.74,-0.61,100,20,0.051,15.0,1.23,0.26,OK,False,2.6,Normal,,,,,Why Microsoft (MSFT) Outpaced the Stock Market Today
+2026-12-25,01:23,BA,,,,,47.1,0.37,24,12,50.0,1.58,1.23,56,20,0.255,10.0,1.39,-0.55,OK,False,0.0,Normal,,,,,Boeing Stock Is Down 26% in 2026 Despite Another Dreamliner Win
+2026-12-25,01:23,GOOGL,,,,,53.7,0.37,15,10,66.7,1.93,1.35,48,20,0.098,5.0,1.05,-0.21,DEBIL,False,0.0,Normal,,,,,Why Alphabet Stock Is Rallying Off a 52-Week Low Today
+2026-12-25,01:23,AMD,,,,,53.1,0.34,24,13,54.2,1.78,0.79,100,20,0.077,20.0,0.94,0.0,OK,False,0.0,Normal,,,,,Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver?
+2026-12-25,01:23,JPM,,,,,45.9,0.25,6,1,16.7,-2.31,-1.58,100,20,0.204,5.0,1.97,0.0,DEBIL,False,0.0,Normal,,,,,JPMorgan Names Texas Instruments a Top Semiconductor Stock for 2027
