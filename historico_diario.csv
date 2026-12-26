@@ -461,3 +461,28 @@ fecha_dia,hora,ticker,precio,ret_3d_pct,ret_6m_pct,exceso_3d_pct,rsi_14,ratio_vo
 2026-12-25,01:23,GOOGL,,,,,53.7,0.37,15,10,66.7,1.93,1.35,48,20,0.098,5.0,1.05,-0.21,DEBIL,False,0.0,Normal,,,,,Why Alphabet Stock Is Rallying Off a 52-Week Low Today
 2026-12-25,01:23,AMD,,,,,53.1,0.34,24,13,54.2,1.78,0.79,100,20,0.077,20.0,0.94,0.0,OK,False,0.0,Normal,,,,,Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver?
 2026-12-25,01:23,JPM,,,,,45.9,0.25,6,1,16.7,-2.31,-1.58,100,20,0.204,5.0,1.97,0.0,DEBIL,False,0.0,Normal,,,,,JPMorgan Names Texas Instruments a Top Semiconductor Stock for 2027
+2026-12-26,01:14,AMD,481.1,-4.72,-10.82,-5.92,52.0,0.34,24,13,54.2,1.78,0.79,100,20,-0.001,20.0,0.51,0.0,OK,False,22.2,Normal,,,,,AMD Stock Quote Price and Forecast
+2026-12-26,01:14,CRM,156.67,0.85,-0.34,-0.35,27.4,0.39,22,8,36.4,-2.46,-2.28,96,20,-0.024,15.0,0.96,0.21,OK,False,17.2,Normal,,,,,"Salesforce Stock Is Having Its Worst December Ever, Weeks After Record Revenue"
+2026-12-26,01:14,NKE,33.29,2.78,-17.97,1.58,43.8,0.33,27,11,40.7,-0.49,-1.3,100,20,-0.185,30.0,0.25,1.1,SIN_DATOS,False,16.5,Normal,,,,,Nike (NKE) Stock Still Looks Undervalued As Cash Flow Recovers
+2026-12-26,01:14,V,447.41,3.4,31.44,2.2,66.6,0.31,5,2,40.0,1.31,0.07,95,20,0.113,0.0,1.2,1.09,OK,False,10.9,Normal,,,,,"Vector Science and Therapeutics Corp. (PAIN.V) Stock Price, News, Quote & History"
+2026-12-26,01:14,TGT,157.95,-0.78,19.69,-1.98,41.0,0.55,16,9,56.2,2.27,-0.01,100,20,0.185,20.0,1.26,0.0,OK,False,10.4,Normal,,,,,Nvidia’s biggest bull resets his stock price target for 2027
+2026-12-26,01:14,DIS,136.27,4.24,40.3,3.04,72.1,0.26,20,13,65.0,1.55,0.78,80,20,0.212,0.0,0.79,1.02,OK,False,10.2,Normal,,,,,"Disney Stock: Buy, Sell, or Hold in 2027?"
+2026-12-26,01:14,NVDA,141.83,0.28,-27.06,-0.92,47.4,0.42,22,16,72.7,3.75,3.21,100,20,-0.093,20.0,0.51,0.42,OK,False,10.0,Normal,,,,,META_TITLE_QUOTE
+2026-12-26,01:14,MCD,287.03,1.95,8.95,0.75,62.8,0.31,16,7,43.8,0.15,-0.18,66,20,0.165,0.0,1.67,0.99,OK,False,9.9,Normal,,,,,McDonald’s (MCD) Stock Could Be 29% Overvalued Despite Upgrade Pushback
+2026-12-26,01:14,AAPL,345.67,1.07,22.89,-0.13,53.1,0.29,12,8,66.7,2.97,0.94,100,20,-0.063,20.0,-0.35,0.41,OK,False,7.9,Normal,,,,,AAPL Stock Quote Price and Forecast
+2026-12-26,01:14,COST,1051.81,2.06,14.58,0.87,51.5,0.32,7,5,71.4,1.66,1.69,100,20,-0.02,10.0,-0.62,0.43,OK,False,7.9,Normal,,,,,Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem
+2026-12-26,01:14,UBER,61.67,2.07,-18.32,0.87,44.6,0.29,21,14,66.7,4.01,3.33,100,20,0.012,5.0,1.0,0.62,OK,False,6.5,Normal,,,,,"Uber Technologies, Inc. (UBER) Stock Price and Data"
+2026-12-26,01:14,UNH,350.35,0.46,-15.49,-0.73,46.4,0.33,22,12,54.5,-0.61,-1.06,64,20,-0.07,15.0,-0.32,0.04,OK,False,6.5,Normal,,,,,UnitedHealth Group (UNH) Outperforms Broader Market: What You Need to Know
+2026-12-26,01:14,TSLA,393.52,0.51,-4.45,-0.69,55.3,0.4,26,13,50.0,0.21,-0.9,100,20,0.197,0.0,1.09,0.34,OK,False,6.0,Normal,,,,,META_TITLE_QUOTE
+2026-12-26,01:14,META,736.89,1.99,31.18,0.8,68.7,0.36,20,11,55.0,0.19,-0.06,100,20,0.162,10.0,0.99,0.54,OK,False,5.4,Normal,,,,,Why Is Meta Stock Up? A 12% Run in Seven Sessions Into Christmas
+2026-12-26,01:14,CRWD,259.64,1.37,39.8,0.18,58.8,0.29,19,12,63.2,2.55,2.34,100,20,0.173,5.0,0.44,0.44,OK,False,4.4,Normal,,,,,CrowdStrike Stock: AI and Quantum Cybersecurity Boom 2027
+2026-12-26,01:14,ADBE,209.3,3.3,1.39,2.11,43.9,0.38,28,16,57.1,0.59,-0.73,100,20,-0.009,15.0,0.27,0.3,SIN_DATOS,False,4.1,Normal,,,,,Is Adobe Stock Still Worth Holding?
+2026-12-26,01:14,SBUX,106.66,3.11,3.7,1.92,53.7,0.28,19,10,52.6,1.05,-0.15,72,20,0.176,5.0,1.03,0.36,OK,False,3.6,Normal,,,,,Starbucks Is About to Beat McDonald’s Stock for the First Time Since 2020
+2026-12-26,01:14,AMZN,274.21,1.7,14.19,0.51,63.7,0.33,17,10,58.8,3.91,1.92,100,20,0.049,5.0,0.33,0.31,DEBIL,False,3.1,Normal,,,,,Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?
+2026-12-26,01:14,NFLX,65.59,4.0,-11.1,2.8,64.2,0.45,25,15,60.0,2.83,2.53,90,20,0.053,20.0,1.25,0.22,OK,False,2.2,Normal,,,,,Netflix Stock Rides A 7-Day Winning Streak To A 12% Gain
+2026-12-26,01:14,BA,162.22,0.65,-24.44,-0.55,48.7,0.37,24,12,50.0,1.58,1.23,46,20,0.246,10.0,1.26,-1.02,OK,False,2.1,Normal,,,,,Boeing Company (BA) Stock Price and Data
+2026-12-26,01:14,GOOGL,292.91,0.95,-17.06,-0.25,56.0,0.37,15,10,66.7,1.93,1.35,52,20,-0.026,5.0,-0.07,-0.03,DEBIL,False,1.9,Normal,,,,,"Alphabet Inc. (GOOG) stock price, news, quote and history"
+2026-12-26,01:14,MSFT,466.63,1.72,27.09,0.52,49.8,0.26,10,7,70.0,0.74,-0.61,96,20,0.011,20.0,0.95,0.08,OK,False,0.8,Normal,,,,,7 Green Days In A Row: Microsoft Stock Is Up 11%
+2026-12-26,01:14,JPM,311.5,1.82,-4.53,0.62,48.7,0.25,6,1,16.7,-2.31,-1.58,98,20,-0.004,10.0,0.52,0.0,DEBIL,False,0.1,Normal,,,,,JPMorgan Chase (JPM) Opens Kinexys Blockchain Payments To Banks In Japan
+2026-12-26,01:14,PYPL,57.17,3.16,29.45,1.96,54.4,0.36,25,8,32.0,-2.44,-2.1,63,20,0.037,0.0,0.94,-0.04,OK,False,0.0,Normal,,,,,"PayPal Stock at 11 Times Earnings, Below a Rejected Buyout Price: Is It a Bargain?"
+2026-12-26,01:14,LULU,96.18,6.94,-15.85,5.74,47.6,0.33,32,15,46.9,-1.79,-2.4,63,20,0.127,5.0,2.53,-0.87,OK,False,0.0,Normal,,,,,Lululemon Athletica (NASDAQ:LULU): A GARP Case for Quality Growth at a Reasonable Price
