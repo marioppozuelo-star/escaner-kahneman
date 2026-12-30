@@ -511,3 +511,28 @@ fecha_dia,hora,ticker,precio,ret_3d_pct,ret_6m_pct,exceso_3d_pct,rsi_14,ratio_vo
 2026-12-29,03:44,SBUX,107.89,3.03,6.81,1.67,56.6,0.52,20,10,50.0,0.69,-0.2,50,20,0.235,5.0,1.57,-0.53,OK,False,0.0,Normal,,,,,Starbucks Corp. stock outperforms competitors on strong trading day
 2026-12-29,03:44,DIS,135.3,2.38,41.66,1.03,68.8,0.61,19,12,63.2,1.4,0.79,34,20,0.169,20.0,0.46,-1.26,OK,False,0.0,Normal,,,,,Short Sellers Haven’t Bet This Much Against Disney Stock Since 2019
 2026-12-29,03:44,UNH,355.21,3.23,-13.46,1.87,50.2,0.66,22,12,54.5,-0.61,-1.06,40,20,0.098,10.0,1.58,-0.72,OK,False,0.0,Normal,,,,,UnitedHealth (UNH) Stock May Look Reasonable After Higher Bid News
+2026-12-30,01:53,UBER,,,,,41.4,0.94,21,15,71.4,3.99,3.6,72,20,-0.385,45.0,-2.14,-0.69,OK,False,22.3,Normal,,,,,Why is Uber stock sliding today?
+2026-12-30,01:53,GOOGL,,,,,53.7,0.67,15,10,66.7,1.93,1.35,52,20,-0.381,45.0,-3.01,0.0,DEBIL,False,19.5,Normal,,,,,Google Says Attacker Stole Code From Two Gemini AI Models In Christmas Cyberattack
+2026-12-30,01:53,NVDA,,,,,47.5,0.52,21,15,71.4,3.33,2.94,100,20,-0.38,45.0,-0.83,0.4,OK,False,17.7,Normal,,,,,Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen.
+2026-12-30,01:53,NKE,,,,,46.2,0.67,27,11,40.7,-0.49,-1.3,93,20,-0.287,35.0,-0.36,0.84,SIN_DATOS,False,17.4,Normal,,,,,Guggenheim Securities' Simeon Siegel on Nike stock: Everything is fixable
+2026-12-30,01:53,CRM,,,,,27.0,0.57,22,8,36.4,-2.46,-2.28,73,20,-0.121,20.0,0.37,-1.03,OK,False,16.5,Normal,,,,,Why Salesforce Stock’s Worst May Not Be Over
+2026-12-30,01:53,MSFT,,,,,48.5,0.43,10,7,70.0,0.74,-0.61,100,20,-0.29,40.0,-0.55,0.3,OK,False,13.0,Normal,,,,,How Deep Could Microsoft Stock’s Next Fall Go?
+2026-12-30,01:53,PYPL,,,,,52.6,0.53,25,9,36.0,-1.76,-1.26,34,20,-0.145,15.0,-1.72,-1.19,OK,False,12.2,Normal,,,,,"PayPal Stock Looks Cheap, But Its Checkout Is Stuck"
+2026-12-30,01:53,COST,,,,,51.9,0.51,7,5,71.4,1.66,1.69,100,20,-0.033,15.0,-0.66,0.41,OK,False,8.2,Normal,,,,,Costco Stock Is About to Beat Walmart for the First Time Since 2023
+2026-12-30,01:53,JPM,,,,,48.6,0.61,6,1,16.7,-2.31,-1.58,100,20,-0.139,15.0,-0.34,0.23,DEBIL,False,7.5,Normal,,,,,"JPMorgan Chase & Co. (JPM-PJ) Stock Price, News, Quote & History"
+2026-12-30,01:53,META,,,,,65.7,0.55,20,11,55.0,0.19,-0.06,68,20,-0.089,15.0,-1.03,-0.76,OK,False,7.4,Normal,,,,,"Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027"
+2026-12-30,01:53,LULU,,,,,52.5,0.59,32,15,46.9,-1.79,-2.4,51,20,-0.271,40.0,0.01,-1.17,OK,False,6.8,Normal,,,,,"Lululemon Stock Is 81% Below Its Record After a ""Terrible Holiday"""
+2026-12-30,01:53,AMZN,,,,,63.5,0.47,17,10,58.8,3.68,2.04,92,20,-0.096,20.0,-0.8,-1.59,DEBIL,False,6.4,Normal,,,,,Amazon shares are doing something unusual
+2026-12-30,01:53,BA,,,,,48.0,0.65,25,12,48.0,1.34,1.1,39,20,-0.187,20.0,-0.26,-1.22,OK,False,6.0,Normal,,,,,Should You Buy Boeing Stock Now Or Wait?
+2026-12-30,01:53,UNH,,,,,50.2,0.57,22,12,54.5,-0.61,-1.06,80,20,0.047,15.0,0.9,0.58,OK,False,5.8,Normal,,,,,UNH Stock Quote Price and Forecast
+2026-12-30,01:53,ADBE,,,,,42.2,0.53,28,16,57.1,1.03,-0.5,99,20,0.009,15.0,0.37,0.32,SIN_DATOS,False,5.3,Normal,,,,,Is Adobe Stock a Value Trap After Losing About 40% in 2026?
+2026-12-30,01:53,TSLA,,,,,51.5,0.46,27,13,48.1,1.58,0.32,100,20,-0.052,15.0,0.09,0.32,OK,False,4.5,Normal,,,,,Tesla Stock Can Deal With the NHTSA’s Expanded Door-Handle Probe
+2026-12-30,01:53,AAPL,,,,,51.0,0.48,12,8,66.7,2.97,0.94,100,20,0.104,5.0,1.53,0.39,OK,False,3.9,Normal,,,,,"Dow Jones Tech Titan Apple Stock, Elon Musk-Led SpaceX Approach New Buy Points"
+2026-12-30,01:53,V,,,,,66.3,0.65,5,2,40.0,1.31,0.07,50,20,-0.006,5.0,-0.55,-0.92,OK,False,2.9,Normal,,,,,V Stock Quote Price and Forecast
+2026-12-30,01:53,CRWD,,,,,58.5,0.56,19,11,57.9,3.8,3.28,86,20,0.053,20.0,-0.33,-0.07,OK,False,1.7,Normal,,,,,CrowdStrike Stock Has Soared 128% in 2026. Here’s Where It Could Be by the End of 2027
+2026-12-30,01:53,NFLX,,,,,59.8,0.81,25,14,56.0,2.24,2.17,57,20,-0.05,15.0,0.39,-0.92,OK,False,1.3,Normal,,,,,Netflix (NFLX) Dips More Than Broader Market: What You Should Know
+2026-12-30,01:53,SBUX,,,,,56.6,0.59,19,10,52.6,1.05,-0.15,44,20,0.291,10.0,1.99,-0.76,OK,False,0.0,Normal,,,,,Starbucks' Next Move: Pizza?
+2026-12-30,01:53,DIS,,,,,68.8,0.38,19,12,63.2,1.4,0.79,38,20,0.133,15.0,0.19,-0.99,OK,False,0.0,Normal,,,,,"The Walt Disney Company (DIS) stock price, news, quote and history"
+2026-12-30,01:53,MCD,,,,,63.7,0.49,16,7,43.8,0.15,-0.18,48,20,0.029,0.0,0.17,-0.14,OK,False,0.0,Normal,,,,,MCD Stock Quote Price and Forecast
+2026-12-30,01:53,AMD,,,,,52.5,0.44,24,13,54.2,1.45,0.63,100,20,0.062,15.0,0.82,0.0,OK,False,0.0,Normal,,,,,Is AMD Stock a Buy for 2027?
+2026-12-30,01:53,TGT,,,,,47.3,0.68,16,9,56.2,2.27,-0.01,100,20,0.006,25.0,0.27,0.0,OK,False,0.0,Normal,,,,,Is Target Stock Still Worth Holding?
