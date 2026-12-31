@@ -524,3 +524,28 @@ fecha_dia,hora,ticker,precio,ret_1d_pct,ret_2d_pct,exceso_2d_pct,rsi_14,sobre_sm
 2026-12-30,01:55,UBER,,,,,41.4,False,0.94,,22,9,40.9,1.28,0.91,0.84,59,20,-0.476,5.0,-2.98,-0.43,OK,False,0.0,Normal,,,,,Why is Uber stock sliding today?
 2026-12-30,01:55,COIN,,,,,43.3,False,0.6,,22,14,63.6,3.23,3.82,3.26,100,20,-0.649,5.0,-2.54,0.0,DEBIL,False,0.0,Normal,,,,,"US judge blocks Kalshi, Coinbase stock perpetuals"
 2026-12-30,01:55,MRVL,,,,,50.3,False,0.45,,24,12,50.0,-0.03,1.61,1.29,14,14,-0.134,0.0,-0.51,-1.26,OK,False,0.0,Normal,,,,,Why Marvell Technology (MRVL) Is Back In The Spotlight
+2026-12-31,01:45,PANW,,,,,73.3,False,1.02,,18,9,50.0,1.23,1.59,1.17,100,20,0.261,50.0,1.48,0.57,OK,False,27.9,Normal,,,,,StoneX Downgrades Palo Alto Networks Stock and Drops Its $400 Target
+2026-12-31,01:45,NET,,,,,63.5,False,0.74,,27,13,48.1,0.84,-0.11,-0.54,100,20,0.055,20.0,0.28,0.97,OK,False,22.3,Normal,,,,,Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?
+2026-12-31,01:45,AMZN,,,,,63.4,False,0.63,,15,9,60.0,0.68,0.61,-0.39,81,20,0.116,15.0,0.79,-0.23,OK,False,20.9,Normal,,,,,Amazon Stock Looks Set to Soar in 2027. How Anthropic’s Earnings Could Be an Issue.
+2026-12-31,01:45,SHOP,,,,,65.7,False,0.31,,26,15,57.7,1.6,0.25,-0.14,42,20,0.073,25.0,-0.15,0.73,OK,False,20.4,Normal,,,,,Shopify (SHOP) Stock Could Be Fully Priced After Shell Launch
+2026-12-31,01:45,PLTR,,,,,68.2,False,1.19,,29,15,51.7,0.79,0.53,0.15,0,0,0.0,0.0,-0.43,-5.08,OK,False,18.2,Normal,,,,,
+2026-12-31,01:45,AVGO,,,,,64.7,False,0.5,,20,7,35.0,1.3,-0.47,-0.2,100,20,-0.165,5.0,-1.33,0.22,OK,False,16.1,Normal,,,,,Should You Buy Broadcom Stock After It Reportedly Agreed to Lend Oracle Up to $15.7 Billion?
+2026-12-31,01:45,CRWD,,,,,60.3,False,1.03,,21,10,47.6,-0.14,-0.2,-0.38,0,0,0.0,0.0,-0.59,-3.1,OK,False,15.5,Normal,,,,,
+2026-12-31,01:45,META,,,,,63.1,False,0.79,,13,10,76.9,0.9,2.08,1.66,69,20,-0.268,5.0,-2.31,-0.09,OK,False,15.0,Normal,,,,,"Meta, IBD Stock Of The Day, Slips After AI Chief Disparages Humans"
+2026-12-31,01:45,DIS,,,,,69.1,False,0.5,,14,9,64.3,-0.29,0.22,0.28,44,20,-0.033,20.0,-1.06,-0.32,OK,False,15.0,Normal,,,,,Can Disney's Strong Cash Flow Fuel Its Next Phase of Expansion?
+2026-12-31,01:45,SBUX,,,,,56.4,False,0.55,,12,7,58.3,-0.14,0.53,-1.35,44,20,0.118,35.0,0.28,-0.35,OK,False,15.0,Normal,,,,,Starbucks Corporation (SBUX) Is a Trending Stock: Facts to Know Before Betting on It
+2026-12-31,01:45,DDOG,,,,,52.3,False,0.73,,22,13,59.1,0.25,1.16,0.5,48,20,0.146,30.0,1.98,0.33,OK,False,13.8,Normal,,,,,"Datadog, Inc. (DDOG) stock price, news, quote and history"
+2026-12-31,01:45,SPOT,,,,,55.2,False,0.61,,20,8,40.0,-1.32,-1.48,-2.06,70,20,0.079,15.0,0.87,0.01,OK,False,13.4,Normal,,,,,SPOT Jan 2027 630.000 call (SPOT270108C00630000) Interactive Stock Chart - Yahoo Finance
+2026-12-31,01:45,AMD,,,,,51.1,False,0.55,,18,8,44.4,-0.8,-1.29,-0.86,100,20,0.147,20.0,1.13,0.22,OK,False,9.1,Normal,,,,,"Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027"
+2026-12-31,01:45,NVDA,,,,,46.2,False,0.62,,12,7,58.3,1.38,2.74,2.72,100,20,0.096,20.0,1.55,0.0,OK,False,8.5,Normal,,,,,"I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason"
+2026-12-31,01:45,DASH,,,,,51.6,False,0.56,,19,13,68.4,-0.29,1.64,0.49,43,20,0.045,5.0,0.93,-0.33,OK,False,4.8,Normal,,,,,DoorDash (DASH) Stock Looks Rich As Food Delivery Market Growth Accelerates
+2026-12-31,01:45,NFLX,,,,,53.6,False,0.66,,15,10,66.7,2.43,2.82,3.24,57,20,-0.35,5.0,-2.24,-0.2,OK,False,4.0,Normal,,,,,"Netflix Stock Fell A Third, Its Business Did Not"
+2026-12-31,01:45,PYPL,,,,,51.0,False,0.69,,14,7,50.0,0.15,-0.19,-0.73,25,20,0.035,15.0,0.61,-1.08,OK,False,3.3,Normal,,,,,Paypal (PYPL) Registers a Bigger Fall Than the Market: Important Facts to Note
+2026-12-31,01:45,TSM,,,,,45.3,False,0.59,,16,8,50.0,0.84,1.36,0.87,97,20,0.019,35.0,-0.44,0.56,OK,False,3.3,Normal,,,,,"TSMC Could Spend $85 Billion in 2027, and Chip Equipment Stocks Are Crashing Anyway"
+2026-12-31,01:45,UBER,,,,,34.7,False,0.99,,23,9,39.1,0.62,0.48,0.52,0,0,0.0,0.0,0.69,-2.83,OK,False,2.8,Normal,,,,,
+2026-12-31,01:45,HOOD,,,,,47.4,False,0.66,,25,14,56.0,2.02,1.44,1.07,93,20,-0.239,10.0,-2.43,0.47,OK,False,2.3,Normal,,,,,Robinhood Plots a Tesla-Style Payout—How Many Billions the CEO Could Get
+2026-12-31,01:45,NKE,,,,,44.8,False,0.71,,11,7,63.6,0.44,0.29,-0.46,69,20,-0.288,5.0,-0.52,0.37,DEBIL,False,1.9,Normal,,,,,NKE: Nike registers 16M more shares for employee stock plan
+2026-12-31,01:45,TSLA,,,,,50.8,False,0.61,,14,6,42.9,1.13,1.76,0.5,100,20,-0.285,5.0,-0.92,0.22,OK,False,1.1,Normal,,,,,Is Tesla Stock a Buy Below $400 Without a SpaceX Deal? Here's My Honest Take.
+2026-12-31,01:45,ARM,,,,,49.7,False,0.63,,23,10,43.5,4.96,2.57,2.31,39,20,-0.035,25.0,0.19,0.03,OK,False,0.9,Normal,,,,,Arm Is Up 56% in 2026 but Slipped This Week. Our Model Sees 42% More Upside
+2026-12-31,01:45,MRVL,,,,,48.9,False,0.57,,24,12,50.0,-0.03,1.61,1.29,0,0,0.0,0.0,0.2,-1.74,OK,False,0.8,Normal,,,,,
+2026-12-31,01:45,COIN,,,,,42.0,False,0.66,,22,14,63.6,3.23,3.82,3.26,100,20,-0.351,15.0,-0.77,0.0,DEBIL,False,0.0,Normal,,,,,"US judge blocks Kalshi, Coinbase stock perpetuals"

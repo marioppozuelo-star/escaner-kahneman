@@ -536,3 +536,28 @@ fecha_dia,hora,ticker,precio,ret_3d_pct,ret_6m_pct,exceso_3d_pct,rsi_14,ratio_vo
 2026-12-30,01:53,MCD,,,,,63.7,0.49,16,7,43.8,0.15,-0.18,48,20,0.029,0.0,0.17,-0.14,OK,False,0.0,Normal,,,,,MCD Stock Quote Price and Forecast
 2026-12-30,01:53,AMD,,,,,52.5,0.44,24,13,54.2,1.45,0.63,100,20,0.062,15.0,0.82,0.0,OK,False,0.0,Normal,,,,,Is AMD Stock a Buy for 2027?
 2026-12-30,01:53,TGT,,,,,47.3,0.68,16,9,56.2,2.27,-0.01,100,20,0.006,25.0,0.27,0.0,OK,False,0.0,Normal,,,,,Is Target Stock Still Worth Holding?
+2026-12-31,01:44,CRM,,,,,27.5,0.67,22,8,36.4,-2.2,-1.96,99,20,-0.324,40.0,-0.66,0.53,OK,False,29.8,Normal,,,,,"Salesforce (CRM) Faces AI Agent Pressure, Is It Still A Bargain?"
+2026-12-31,01:44,GOOGL,,,,,50.0,0.66,15,10,66.7,1.93,1.35,79,20,-0.267,40.0,-1.61,1.33,DEBIL,False,28.0,Normal,,,,,Reddit Inc (RDDT: NYSE) Stock price and news – Google Finance
+2026-12-31,01:44,UBER,,,,,34.7,0.99,20,14,70.0,4.43,3.82,94,20,-0.331,45.0,-1.5,0.4,OK,False,27.5,Normal,,,,,Uber Stock Is Near a 52-Week Low. Is It Time to Buy?
+2026-12-31,01:44,NKE,,,,,44.8,0.71,27,11,40.7,-0.49,-1.3,100,20,-0.334,40.0,-0.61,1.06,SIN_DATOS,False,22.2,Normal,,,,,NKE: Nike registers 16M more shares for employee stock plan
+2026-12-31,01:44,CRWD,,,,,60.3,1.03,19,11,57.9,3.8,3.28,100,20,-0.178,35.0,-1.9,0.5,OK,False,19.2,Normal,,,,,Why CrowdStrike Stock Was Climbing Today
+2026-12-31,01:44,NFLX,,,,,53.6,0.66,25,14,56.0,2.24,2.17,81,20,-0.353,45.0,-2.04,-0.01,OK,False,18.8,Normal,,,,,"Netflix Stock Fell A Third, Its Business Did Not"
+2026-12-31,01:44,META,,,,,63.1,0.79,20,11,55.0,0.19,-0.06,90,20,-0.181,25.0,-1.72,0.14,OK,False,14.5,Normal,,,,,"Meta, IBD Stock Of The Day, Slips After AI Chief Disparages Humans"
+2026-12-31,01:44,TSLA,,,,,50.8,0.61,23,10,43.5,-0.44,-1.54,100,20,-0.238,30.0,-0.65,0.32,OK,False,12.4,Normal,,,,,Is Tesla Stock a Buy Below $400 Without a SpaceX Deal? Here's My Honest Take.
+2026-12-31,01:44,UNH,,,,,49.2,0.56,22,12,54.5,-0.61,-1.06,100,20,0.011,15.0,0.47,1.21,OK,False,12.1,Normal,,,,,UnitedHealth Group (UNH) Dips More Than Broader Market: What You Should Know
+2026-12-31,01:44,LULU,,,,,50.3,0.67,32,15,46.9,-1.79,-2.4,68,20,-0.341,45.0,-0.36,-0.39,OK,False,10.3,Normal,,,,,Lululemon (LULU) Stock Still Trades At A Discount As Shares Fell 81%
+2026-12-31,01:44,ADBE,,,,,40.3,0.59,28,16,57.1,1.03,-0.5,100,20,-0.032,10.0,0.14,0.35,SIN_DATOS,False,7.8,Normal,,,,,Is Adobe Stock a Value Trap After Losing About 40% in 2026?
+2026-12-31,01:44,AAPL,,,,,50.6,0.67,12,8,66.7,2.97,0.94,100,20,-0.06,15.0,-0.4,0.38,OK,False,7.3,Normal,,,,,AAPL Stock Quote Price and Forecast
+2026-12-31,01:44,V,,,,,66.0,0.6,5,3,60.0,3.46,1.41,54,20,-0.037,5.0,-0.99,-0.7,OK,False,5.9,Normal,,,,,"Nuvau Minerals Inc. (NMC.V) Stock Price, News, Quote & History"
+2026-12-31,01:44,JPM,,,,,48.3,0.59,6,1,16.7,-1.33,-0.56,100,20,-0.089,10.0,-0.02,0.23,DEBIL,False,4.6,Normal,,,,,JPM: SEC Form FWP filed by JP Morgan Chase & Co.
+2026-12-31,01:44,SBUX,,,,,56.4,0.55,20,10,50.0,0.69,-0.2,0,0,0.0,0.0,-0.86,-2.54,OK,False,4.3,Normal,,,,,
+2026-12-31,01:44,AMZN,,,,,63.4,0.63,16,9,56.2,3.19,1.32,100,20,0.116,0.0,0.99,0.43,DEBIL,False,4.3,Normal,,,,,Amazon Stock Looks Set to Soar in 2027. How Anthropic’s Earnings Could Be an Issue.
+2026-12-31,01:44,COST,,,,,53.3,0.6,7,5,71.4,1.66,1.69,100,20,0.083,5.0,0.3,0.4,OK,False,4.0,Normal,,,,,Costco (COST) Stock May Look Fully Priced Following Tariff Refund Price Cuts
+2026-12-31,01:44,NVDA,,,,,46.2,0.62,20,14,70.0,3.36,3.02,100,20,0.096,5.0,1.41,0.39,OK,False,3.9,Normal,,,,,"I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason"
+2026-12-31,01:44,MCD,,,,,66.4,0.43,16,7,43.8,0.15,-0.18,56,20,0.011,5.0,-0.0,0.36,OK,False,3.6,Normal,,,,,McDonald's vs. PepsiCo: Which Iconic Consumer Stock Is a Better Buy for 2027?
+2026-12-31,01:44,MSFT,,,,,47.6,0.57,10,7,70.0,0.74,-0.61,100,20,0.06,15.0,1.22,0.29,OK,False,2.9,Normal,,,,,Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?
+2026-12-31,01:44,DIS,,,,,69.1,0.5,19,12,63.2,1.4,0.79,45,20,0.037,20.0,-0.51,-0.61,OK,False,2.5,Normal,,,,,Can Disney's Strong Cash Flow Fuel Its Next Phase of Expansion?
+2026-12-31,01:44,TGT,,,,,47.0,0.79,16,9,56.2,2.27,-0.01,100,20,-0.019,30.0,0.14,0.0,OK,False,0.5,Normal,,,,,StoneX Downgrades Palo Alto Networks Stock and Drops Its $400 Target
+2026-12-31,01:44,PYPL,,,,,51.0,0.69,25,9,36.0,-1.76,-1.26,39,20,0.037,0.0,0.82,-0.91,OK,False,0.0,Normal,,,,,Paypal (PYPL) Registers a Bigger Fall Than the Market: Important Facts to Note
+2026-12-31,01:44,BA,,,,,46.6,0.8,24,12,50.0,1.58,1.23,53,20,0.0,10.0,0.4,-0.49,OK,False,0.0,Normal,,,,,"Is Boeing Stock Still Worth Holding? $100,000 Became $79,000"
+2026-12-31,01:44,AMD,,,,,51.1,0.55,22,11,50.0,0.56,-0.01,100,20,0.148,10.0,1.24,0.0,OK,False,0.0,Normal,,,,,"Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027"
