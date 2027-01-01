@@ -561,3 +561,28 @@ fecha_dia,hora,ticker,precio,ret_3d_pct,ret_6m_pct,exceso_3d_pct,rsi_14,ratio_vo
 2026-12-31,01:44,PYPL,,,,,51.0,0.69,25,9,36.0,-1.76,-1.26,39,20,0.037,0.0,0.82,-0.91,OK,False,0.0,Normal,,,,,Paypal (PYPL) Registers a Bigger Fall Than the Market: Important Facts to Note
 2026-12-31,01:44,BA,,,,,46.6,0.8,24,12,50.0,1.58,1.23,53,20,0.0,10.0,0.4,-0.49,OK,False,0.0,Normal,,,,,"Is Boeing Stock Still Worth Holding? $100,000 Became $79,000"
 2026-12-31,01:44,AMD,,,,,51.1,0.55,22,11,50.0,0.56,-0.01,100,20,0.148,10.0,1.24,0.0,OK,False,0.0,Normal,,,,,"Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027"
+2027-01-01,01:56,CRM,,,,,25.2,0.55,22,8,36.4,-2.46,-2.28,100,20,-0.175,30.0,0.12,0.58,OK,False,25.0,Normal,,,,,Salesforce (CRM) Stock Gets Fair Value Trim As Analysts Question FY28 Growth Story
+2027-01-01,01:56,GOOGL,,,,,47.4,0.68,15,10,66.7,1.93,1.35,94,20,-0.114,25.0,-0.42,1.98,DEBIL,False,24.8,Normal,,,,,Alphabet (GOOGL) Stock May Be 43% Undervalued After Gemini Cyberattack
+2027-01-01,01:56,UBER,,,,,33.0,0.86,20,13,65.0,3.7,3.18,92,20,-0.246,35.0,-0.79,0.29,OK,False,22.0,Normal,,,,,Coupang vs. Uber Technologies: Which Stock Is a Better Buy for 2027?
+2027-01-01,01:56,META,,,,,57.0,1.06,20,11,55.0,0.19,-0.06,95,20,-0.237,35.0,-2.0,0.34,OK,False,19.9,Normal,,,,,"Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback"
+2027-01-01,01:56,NFLX,,,,,50.9,0.69,25,14,56.0,2.24,2.17,100,20,-0.223,35.0,-0.86,0.7,OK,False,16.9,Normal,,,,,"Will Netflix Do 'A Big, Dumb Deal' To Spur Growth In 2027?"
+2027-01-01,01:56,TSLA,,,,,52.4,0.77,26,12,46.2,0.67,-0.57,100,20,-0.331,40.0,-1.01,0.31,OK,False,16.4,Normal,,,,,Tesla stock suffers second-worst annual decline of all time
+2027-01-01,01:56,PYPL,,,,,47.8,1.15,25,9,36.0,-1.76,-1.26,39,20,-0.172,20.0,-1.98,-0.88,OK,False,15.7,Normal,,,,,Nu vs. PayPal: Which Fintech Stock Has More Upside in 2027?
+2027-01-01,01:56,NKE,,,,,40.2,0.87,27,11,40.7,-0.49,-1.3,98,20,-0.081,15.0,0.84,0.94,SIN_DATOS,False,15.0,Normal,,,,,"Nike: Just buy it — for less, says Mike Khouw"
+2027-01-01,01:56,AAPL,,,,,46.8,0.65,12,8,66.7,2.97,0.94,100,20,-0.147,25.0,-1.37,0.37,OK,False,14.2,Normal,,,,,Jim Cramer Says Apple's 2016 Selloff Shows the Danger of Confusing a Falling Stock With a Failing Business
+2027-01-01,01:56,V,,,,,61.6,1.27,5,2,40.0,1.31,0.07,81,20,-0.041,5.0,-1.01,0.54,OK,False,14.2,Normal,,,,,"Artemis Gold Inc. (ARTG.V) Stock Price, News, Quote & History"
+2027-01-01,01:56,CRWD,,,,,64.1,0.79,19,11,57.9,3.8,3.28,100,20,-0.098,20.0,-1.21,0.49,OK,False,13.4,Normal,,,,,CrowdStrike vs. Palantir: Cyber Survival vs. Cult Multiple—One Stock Is About to Get Re-Rated
+2027-01-01,01:56,SBUX,,,,,55.0,0.67,20,10,50.0,0.74,-0.31,68,20,-0.05,20.0,-1.29,0.33,OK,False,11.0,Normal,,,,,Starbucks (SBUX) Registers a Bigger Fall Than the Market: Important Facts to Note
+2027-01-01,01:56,UNH,,,,,45.8,0.63,23,13,56.5,-0.49,-0.86,79,20,-0.083,15.0,-0.59,0.48,OK,False,9.8,Normal,,,,,"UnitedHealth Group (UNH) Is Back In Focus, What Is Catching Attention?"
+2027-01-01,01:56,ADBE,,,,,37.7,0.61,28,16,57.1,0.59,-0.73,100,20,-0.007,10.0,0.27,0.34,SIN_DATOS,False,9.0,Normal,,,,,Accenture vs. Adobe: Which Tech Stock Is a Better Buy for 2027?
+2027-01-01,01:56,LULU,,,,,50.4,0.59,32,15,46.9,-1.79,-2.4,64,20,-0.257,30.0,0.1,-0.56,OK,False,6.4,Normal,,,,,Here’s Why GreensKeeper Asset Management Exited lululemon athletica (LULU)
+2027-01-01,01:56,MSFT,,,,,47.7,0.59,10,7,70.0,0.74,-0.61,100,20,-0.115,30.0,0.29,0.29,OK,False,5.8,Normal,,,,,Why Rates Are The Wrong Guide To Microsoft Stock
+2027-01-01,01:56,COST,,,,,52.0,0.49,7,5,71.4,1.66,1.69,100,20,0.019,15.0,-0.24,0.39,OK,False,5.1,Normal,,,,,"Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000."
+2027-01-01,01:56,NVDA,,,,,43.8,0.56,21,15,71.4,3.33,2.94,100,20,-0.013,20.0,0.83,0.38,OK,False,5.0,Normal,,,,,META_TITLE_QUOTE
+2027-01-01,01:56,JPM,,,,,45.0,0.61,6,1,16.7,-1.33,-0.56,100,20,-0.095,10.0,-0.06,0.22,DEBIL,False,4.9,Normal,,,,,JPM Stock Quote Price and Forecast
+2027-01-01,01:56,AMZN,,,,,60.4,0.67,17,10,58.8,3.68,2.04,100,20,-0.006,5.0,-0.07,0.42,DEBIL,False,4.7,Normal,,,,,"Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback"
+2027-01-01,01:56,MCD,,,,,63.3,0.5,16,7,43.8,0.15,-0.18,56,20,0.159,10.0,1.42,0.35,OK,False,3.5,Normal,,,,,McDonald's Stock Flashes Bullish Signal After 25% Recovery
+2027-01-01,01:56,TGT,,,,,42.6,0.79,16,9,56.2,2.27,-0.01,100,20,-0.039,25.0,0.04,0.0,OK,False,2.8,Normal,,,,,Why Has Target Stock Gone Up So Much?
+2027-01-01,01:56,DIS,,,,,66.7,0.55,19,11,57.9,1.18,0.74,37,20,0.031,20.0,-0.54,-0.98,OK,False,2.7,Normal,,,,,Disney: Breakout Is Here - Successful One Disney Strategy With Overbought Risks
+2027-01-01,01:56,BA,,,,,46.2,0.81,24,12,50.0,1.58,1.23,54,20,0.041,15.0,0.53,-0.43,OK,False,0.0,Normal,,,,,Boeing's Series A Preferred Stock Shares Cross 6% Yield Mark
+2027-01-01,01:56,AMD,,,,,50.3,0.69,24,13,54.2,1.51,0.72,100,20,0.084,10.0,0.84,0.0,OK,False,0.0,Normal,,,,,"Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price."
